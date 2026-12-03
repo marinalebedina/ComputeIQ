@@ -45,10 +45,25 @@ def compute_iq_pipeline():
         ],
     )
 
-
-    @task
-    def validate_data():
-        print("Validating data quality")
+    validate_data = DockerOperator(
+        task_id = "validate_data",
+        image = "compute-iq-dbt:dev",
+        command="test --project-dir /app --profiles-dir /app",
+        docker_url="unix:///var/run/docker.sock",
+        network_mode="compute-iq_default",
+        mount_tmp_dir=False,
+        auto_remove="success",
+        environment={
+            "DBT_HOST": "postgres",
+            "DBT_PORT": "5432",
+        },
+        mounts=[Mount(
+            source="/run/desktop/mnt/host/c/Users/maril/PycharmProjects/compute-iq/dbt_project",
+            target="/app",
+            type="bind",
+        )
+        ],
+    )
 
     @task
     def reconcile_billing():
@@ -56,7 +71,7 @@ def compute_iq_pipeline():
 
     ingest = ingest_raw_data()
     transform = run_dbt
-    validate = validate_data()
+    validate = validate_data
     reconcile = reconcile_billing()
 
     ingest >> transform >> validate >> reconcile
