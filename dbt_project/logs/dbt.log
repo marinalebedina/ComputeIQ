@@ -1022,3 +1022,1608 @@ LEFT JOIN "computeiq"."analytics"."stg_instances" AS i
 [0m16:03:58.501799 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016985F4E9C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016985EF6930>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016983DE5AC0>]}
 [0m16:03:58.501799 [debug] [MainThread]: Flushing usage events
 [0m16:03:59.295203 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:16:24.817255 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75c15c467530>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75c15d4718e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75c15c466ba0>]}
+
+
+============================== 22:16:24.825696 | 53438bd0-568f-4633-938f-8c548b203c7c ==============================
+[0m22:16:24.825696 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m22:16:24.826442 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'debug': 'False', 'introspect': 'True', 'empty': 'None', 'invocation_command': 'dbt debug --project-dir /app --profiles-dir /app', 'no_print': 'None', 'cache_selected_only': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'log_path': '/app/logs', 'log_format': 'default', 'target_path': 'None', 'use_colors': 'True', 'profiles_dir': '/app', 'quiet': 'False', 'printer_width': '80', 'write_json': 'True', 'log_cache_events': 'False', 'fail_fast': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'static_parser': 'True', 'hints_enabled': 'True', 'version_check': 'True', 'use_experimental_parser': 'False', 'send_anonymous_usage_stats': 'True'}
+[0m22:16:24.826991 [debug] [MainThread]: Tracking: tracking
+[0m22:16:24.845556 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m22:16:24.846129 [info ] [MainThread]: python version: 3.12.16
+[0m22:16:24.846619 [info ] [MainThread]: python path: /usr/local/bin/python3.12
+[0m22:16:24.847143 [info ] [MainThread]: os info: Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.41
+[0m22:16:24.933352 [info ] [MainThread]: Using profiles dir at /app
+[0m22:16:24.934127 [info ] [MainThread]: Using profiles.yml file at /app/profiles.yml
+[0m22:16:24.934620 [info ] [MainThread]: Using dbt_project.yml file at /app/dbt_project.yml
+[0m22:16:24.935569 [info ] [MainThread]: adapter type: postgres
+[0m22:16:24.936198 [info ] [MainThread]: adapter version: 1.11.0
+[0m22:16:25.037666 [info ] [MainThread]: Configuration:
+[0m22:16:25.038456 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m22:16:25.039213 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m22:16:25.040061 [info ] [MainThread]: Required dependencies:
+[0m22:16:25.041577 [debug] [MainThread]: Executing "git --help"
+[0m22:16:25.043883 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m22:16:25.044799 [info ] [MainThread]: Connection:
+[0m22:16:25.045514 [info ] [MainThread]:   host: postgres
+[0m22:16:25.046526 [info ] [MainThread]:   port: 5432
+[0m22:16:25.047404 [info ] [MainThread]:   user: computeiq
+[0m22:16:25.048156 [info ] [MainThread]:   database: computeiq
+[0m22:16:25.048896 [info ] [MainThread]:   schema: analytics
+[0m22:16:25.049473 [info ] [MainThread]:   connect_timeout: 10
+[0m22:16:25.050324 [info ] [MainThread]:   role: None
+[0m22:16:25.051149 [info ] [MainThread]:   search_path: None
+[0m22:16:25.052243 [info ] [MainThread]:   keepalives_idle: 0
+[0m22:16:25.053195 [info ] [MainThread]:   sslmode: None
+[0m22:16:25.054220 [info ] [MainThread]:   sslcert: None
+[0m22:16:25.054712 [info ] [MainThread]:   sslkey: None
+[0m22:16:25.055198 [info ] [MainThread]:   sslrootcert: None
+[0m22:16:25.055932 [info ] [MainThread]:   application_name: dbt
+[0m22:16:25.056425 [info ] [MainThread]:   autocommit: False
+[0m22:16:25.056908 [info ] [MainThread]:   retries: 1
+[0m22:16:25.057572 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m22:16:25.122647 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m22:16:25.157105 [debug] [MainThread]: Using postgres connection "debug"
+[0m22:16:25.157695 [debug] [MainThread]: On debug: select 1 as id
+[0m22:16:25.158141 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m22:16:25.202414 [debug] [MainThread]: SQL status: SELECT 1 in 0.044 seconds
+[0m22:16:25.204249 [debug] [MainThread]: On debug: Close
+[0m22:16:25.204889 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m22:16:25.205410 [info ] [MainThread]: [31m1 check failed:[0m
+[0m22:16:25.205993 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH: "git"
+
+[0m22:16:25.207725 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.5195054, "process_in_blocks": "122744", "process_kernel_time": 0.437405, "process_mem_max_rss": "124660", "process_out_blocks": "2088", "process_user_time": 1.851162}
+[0m22:16:25.208412 [debug] [MainThread]: Command `dbt debug` failed at 22:16:25.208299 after 0.52 seconds
+[0m22:16:25.208905 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m22:16:25.209417 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75c15d531520>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75c15c471af0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75c15cff5d30>]}
+[0m22:16:25.209975 [debug] [MainThread]: Flushing usage events
+[0m22:16:25.649616 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:18:53.917072 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75b8fac74f80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75b8fa5df170>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75b8fa255190>]}
+
+
+============================== 22:18:53.923641 | 0204076d-e4d2-4339-8534-5ac661a2e35f ==============================
+[0m22:18:53.923641 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m22:18:53.924907 [debug] [MainThread]: running dbt with arguments {'write_json': 'True', 'static_parser': 'True', 'version_check': 'True', 'profiles_dir': '/app', 'log_cache_events': 'False', 'log_format': 'default', 'target_path': 'None', 'send_anonymous_usage_stats': 'True', 'no_print': 'None', 'introspect': 'True', 'debug': 'False', 'indirect_selection': 'eager', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'partial_parse': 'True', 'hints_enabled': 'True', 'log_path': '/app/logs', 'use_colors': 'True', 'maximum_seed_size_mib': '1', 'fail_fast': 'False', 'cache_selected_only': 'False', 'quiet': 'False', 'use_experimental_parser': 'False', 'printer_width': '80', 'invocation_command': 'dbt debug --project-dir /app --profiles-dir /app', 'warn_error': 'None', 'empty': 'None'}
+[0m22:18:53.925878 [debug] [MainThread]: Tracking: tracking
+[0m22:18:53.938309 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m22:18:53.938893 [info ] [MainThread]: python version: 3.12.16
+[0m22:18:53.939430 [info ] [MainThread]: python path: /usr/local/bin/python3.12
+[0m22:18:53.940039 [info ] [MainThread]: os info: Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.41
+[0m22:18:53.994796 [info ] [MainThread]: Using profiles dir at /app
+[0m22:18:53.995513 [info ] [MainThread]: Using profiles.yml file at /app/profiles.yml
+[0m22:18:53.996023 [info ] [MainThread]: Using dbt_project.yml file at /app/dbt_project.yml
+[0m22:18:53.996640 [info ] [MainThread]: adapter type: postgres
+[0m22:18:53.997123 [info ] [MainThread]: adapter version: 1.11.0
+[0m22:18:54.096489 [info ] [MainThread]: Configuration:
+[0m22:18:54.097405 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m22:18:54.098241 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m22:18:54.098930 [info ] [MainThread]: Required dependencies:
+[0m22:18:54.099850 [debug] [MainThread]: Executing "git --help"
+[0m22:18:54.103175 [info ] [MainThread]:  - git [[31mERROR[0m]
+
+[0m22:18:54.104605 [info ] [MainThread]: Connection:
+[0m22:18:54.106049 [info ] [MainThread]:   host: postgres
+[0m22:18:54.107356 [info ] [MainThread]:   port: 5432
+[0m22:18:54.108598 [info ] [MainThread]:   user: computeiq
+[0m22:18:54.109176 [info ] [MainThread]:   database: computeiq
+[0m22:18:54.109745 [info ] [MainThread]:   schema: analytics
+[0m22:18:54.110366 [info ] [MainThread]:   connect_timeout: 10
+[0m22:18:54.110913 [info ] [MainThread]:   role: None
+[0m22:18:54.111468 [info ] [MainThread]:   search_path: None
+[0m22:18:54.112007 [info ] [MainThread]:   keepalives_idle: 0
+[0m22:18:54.112545 [info ] [MainThread]:   sslmode: None
+[0m22:18:54.113248 [info ] [MainThread]:   sslcert: None
+[0m22:18:54.114211 [info ] [MainThread]:   sslkey: None
+[0m22:18:54.114769 [info ] [MainThread]:   sslrootcert: None
+[0m22:18:54.115295 [info ] [MainThread]:   application_name: dbt
+[0m22:18:54.115802 [info ] [MainThread]:   autocommit: False
+[0m22:18:54.116296 [info ] [MainThread]:   retries: 1
+[0m22:18:54.117071 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m22:18:54.176918 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m22:18:54.201154 [debug] [MainThread]: Using postgres connection "debug"
+[0m22:18:54.202240 [debug] [MainThread]: On debug: select 1 as id
+[0m22:18:54.202703 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m22:18:54.214018 [debug] [MainThread]: SQL status: SELECT 1 in 0.011 seconds
+[0m22:18:54.215613 [debug] [MainThread]: On debug: Close
+[0m22:18:54.216347 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m22:18:54.217040 [info ] [MainThread]: [31m1 check failed:[0m
+[0m22:18:54.217540 [info ] [MainThread]: Error from git --help: Could not find command, ensure it is in the user's PATH: "git"
+
+[0m22:18:54.219066 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": false, "command_wall_clock_time": 0.39617243, "process_in_blocks": "0", "process_kernel_time": 0.23722, "process_mem_max_rss": "125044", "process_out_blocks": "2088", "process_user_time": 1.684664}
+[0m22:18:54.219744 [debug] [MainThread]: Command `dbt debug` failed at 22:18:54.219630 after 0.40 seconds
+[0m22:18:54.220193 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m22:18:54.220618 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75b8f95bdc10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75b8fae4ebd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75b8fae4ecf0>]}
+[0m22:18:54.221094 [debug] [MainThread]: Flushing usage events
+[0m22:18:54.652215 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:22:59.497716 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a31ee9d3fb0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a31ec7e4530>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a31efd56000>]}
+
+
+============================== 22:22:59.504223 | 379bc389-cb99-4b4b-9c4f-1d1030bf8c0a ==============================
+[0m22:22:59.504223 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m22:22:59.504950 [debug] [MainThread]: running dbt with arguments {'log_format': 'default', 'log_cache_events': 'False', 'introspect': 'True', 'log_path': '/app/logs', 'use_experimental_parser': 'False', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'no_print': 'None', 'printer_width': '80', 'cache_selected_only': 'False', 'quiet': 'False', 'maximum_seed_size_mib': '1', 'hints_enabled': 'True', 'partial_parse': 'True', 'debug': 'False', 'fail_fast': 'False', 'use_colors': 'True', 'version_check': 'True', 'static_parser': 'True', 'indirect_selection': 'eager', 'profiles_dir': '/app', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'invocation_command': 'dbt debug --project-dir /app --profiles-dir /app', 'empty': 'None', 'write_json': 'True'}
+[0m22:22:59.505680 [debug] [MainThread]: Tracking: tracking
+[0m22:22:59.519353 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m22:22:59.519899 [info ] [MainThread]: python version: 3.12.16
+[0m22:22:59.520437 [info ] [MainThread]: python path: /usr/local/bin/python3.12
+[0m22:22:59.520927 [info ] [MainThread]: os info: Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.41
+[0m22:22:59.576667 [info ] [MainThread]: Using profiles dir at /app
+[0m22:22:59.577358 [info ] [MainThread]: Using profiles.yml file at /app/profiles.yml
+[0m22:22:59.578018 [info ] [MainThread]: Using dbt_project.yml file at /app/dbt_project.yml
+[0m22:22:59.578662 [info ] [MainThread]: adapter type: postgres
+[0m22:22:59.579229 [info ] [MainThread]: adapter version: 1.11.0
+[0m22:22:59.679211 [info ] [MainThread]: Configuration:
+[0m22:22:59.680166 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m22:22:59.681047 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m22:22:59.682356 [info ] [MainThread]: Required dependencies:
+[0m22:22:59.683048 [debug] [MainThread]: Executing "git --help"
+[0m22:22:59.689678 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone     Clone a repository into a new directory\n   init      Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add       Add file contents to the index\n   mv        Move or rename a file, a directory, or a symlink\n   restore   Restore working tree files\n   rm        Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect    Use binary search to find the commit that introduced a bug\n   diff      Show changes between commits, commit and working tree, etc\n   grep      Print lines matching a pattern\n   log       Show commit logs\n   show      Show various types of objects\n   status    Show the working tree status\n\ngrow, mark and tweak your common history\n   branch    List, create, or delete branches\n   commit    Record changes to the repository\n   merge     Join two or more development histories together\n   rebase    Reapply commits on top of another base tip\n   reset     Reset current HEAD to the specified state\n   switch    Switch branches\n   tag       Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch     Download objects and refs from another repository\n   pull      Fetch from and integrate with another repository or a local branch\n   push      Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m22:22:59.690365 [debug] [MainThread]: STDERR: "b''"
+[0m22:22:59.691143 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m22:22:59.691899 [info ] [MainThread]: Connection:
+[0m22:22:59.693031 [info ] [MainThread]:   host: postgres
+[0m22:22:59.693663 [info ] [MainThread]:   port: 5432
+[0m22:22:59.694332 [info ] [MainThread]:   user: computeiq
+[0m22:22:59.695031 [info ] [MainThread]:   database: computeiq
+[0m22:22:59.695755 [info ] [MainThread]:   schema: analytics
+[0m22:22:59.696741 [info ] [MainThread]:   connect_timeout: 10
+[0m22:22:59.697793 [info ] [MainThread]:   role: None
+[0m22:22:59.698423 [info ] [MainThread]:   search_path: None
+[0m22:22:59.699211 [info ] [MainThread]:   keepalives_idle: 0
+[0m22:22:59.699793 [info ] [MainThread]:   sslmode: None
+[0m22:22:59.700328 [info ] [MainThread]:   sslcert: None
+[0m22:22:59.700824 [info ] [MainThread]:   sslkey: None
+[0m22:22:59.701308 [info ] [MainThread]:   sslrootcert: None
+[0m22:22:59.701808 [info ] [MainThread]:   application_name: dbt
+[0m22:22:59.702315 [info ] [MainThread]:   autocommit: False
+[0m22:22:59.702774 [info ] [MainThread]:   retries: 1
+[0m22:22:59.703558 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m22:22:59.762591 [debug] [MainThread]: Acquiring new postgres connection 'debug'
+[0m22:22:59.788735 [debug] [MainThread]: Using postgres connection "debug"
+[0m22:22:59.789374 [debug] [MainThread]: On debug: select 1 as id
+[0m22:22:59.789843 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m22:22:59.803995 [debug] [MainThread]: SQL status: SELECT 1 in 0.014 seconds
+[0m22:22:59.805103 [debug] [MainThread]: On debug: Close
+[0m22:22:59.805604 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m22:22:59.806184 [info ] [MainThread]: [32mAll checks passed![0m
+[0m22:22:59.807722 [debug] [MainThread]: Resource report: {"command_name": "debug", "command_success": true, "command_wall_clock_time": 0.41422626, "process_in_blocks": "0", "process_kernel_time": 0.204429, "process_mem_max_rss": "124628", "process_out_blocks": "2088", "process_user_time": 1.715605}
+[0m22:22:59.808440 [debug] [MainThread]: Command `dbt debug` succeeded at 22:22:59.808329 after 0.42 seconds
+[0m22:22:59.808872 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m22:22:59.809424 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a31f13b6ab0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a31ec57ec00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a31ec5c4680>]}
+[0m22:22:59.810014 [debug] [MainThread]: Flushing usage events
+[0m22:23:00.247641 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:23:13.360781 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x723ccb35fe00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x723ccb35cad0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x723ccb77c620>]}
+
+
+============================== 22:23:13.367857 | c1174db3-cd8f-41fe-8d2a-cea86eda8e62 ==============================
+[0m22:23:13.367857 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m22:23:13.368664 [debug] [MainThread]: running dbt with arguments {'invocation_command': 'dbt run --project-dir /app --profiles-dir /app', 'send_anonymous_usage_stats': 'True', 'printer_width': '80', 'use_experimental_parser': 'False', 'write_json': 'True', 'target_path': 'None', 'maximum_seed_size_mib': '1', 'hints_enabled': 'True', 'debug': 'False', 'introspect': 'True', 'log_cache_events': 'False', 'log_format': 'default', 'cache_selected_only': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'no_print': 'None', 'warn_error': 'None', 'empty': 'False', 'quiet': 'False', 'indirect_selection': 'eager', 'partial_parse': 'True', 'fail_fast': 'False', 'profiles_dir': '/app', 'use_colors': 'True', 'log_path': '/app/logs', 'static_parser': 'True', 'version_check': 'True'}
+[0m22:23:13.369193 [debug] [MainThread]: Tracking: tracking
+[0m22:23:13.526371 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'c1174db3-cd8f-41fe-8d2a-cea86eda8e62', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x723ccb35e030>]}
+[0m22:23:13.587655 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'c1174db3-cd8f-41fe-8d2a-cea86eda8e62', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x723ccb5477a0>]}
+[0m22:23:13.589310 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m22:23:13.656517 [debug] [MainThread]: checksum: a8c4bb450c464653e70ec0b788c367d1ac1c8630300c0abccba44bfa19b065b0, vars: {}, profile: compute_iq, target: dev, version: 1.13.0b1
+[0m22:23:13.783576 [info ] [MainThread]: Unable to do partial parsing because profile has changed
+[0m22:23:13.784509 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'c1174db3-cd8f-41fe-8d2a-cea86eda8e62', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x723cc9554c80>]}
+[0m22:23:15.236454 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'c1174db3-cd8f-41fe-8d2a-cea86eda8e62', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x723cc7ddae10>]}
+[0m22:23:15.355677 [debug] [MainThread]: Wrote artifact WritableManifest to /app/target/manifest.json
+[0m22:23:15.366893 [debug] [MainThread]: Wrote artifact SemanticManifest to /app/target/semantic_manifest.json
+[0m22:23:15.388700 [debug] [MainThread]: Wrote artifact OsiDocument to /app/target/osi_document.json
+[0m22:23:15.429432 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'c1174db3-cd8f-41fe-8d2a-cea86eda8e62', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x723cc5049c70>]}
+[0m22:23:15.430086 [info ] [MainThread]: Found 4 models, 6 data tests, 2 sources, 480 macros
+[0m22:23:15.430614 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c1174db3-cd8f-41fe-8d2a-cea86eda8e62', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x723cc5067620>]}
+[0m22:23:15.432905 [info ] [MainThread]: 
+[0m22:23:15.433487 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m22:23:15.433963 [info ] [MainThread]: 
+[0m22:23:15.434799 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m22:23:15.439290 [debug] [ThreadPool]: Acquiring new postgres connection 'list_computeiq'
+[0m22:23:15.479215 [debug] [ThreadPool]: Using postgres connection "list_computeiq"
+[0m22:23:15.480035 [debug] [ThreadPool]: On list_computeiq: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "connection_name": "list_computeiq"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m22:23:15.480509 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m22:23:15.506450 [debug] [ThreadPool]: SQL status: SELECT 6 in 0.026 seconds
+[0m22:23:15.508328 [debug] [ThreadPool]: On list_computeiq: Close
+[0m22:23:15.511046 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_computeiq, now list_computeiq_analytics)
+[0m22:23:15.516064 [debug] [ThreadPool]: Using postgres connection "list_computeiq_analytics"
+[0m22:23:15.516676 [debug] [ThreadPool]: On list_computeiq_analytics: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "connection_name": "list_computeiq_analytics"} */
+select
+      'computeiq' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'analytics'
+    union all
+    select
+      'computeiq' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'analytics'
+    union all
+    select
+      'computeiq' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'analytics'
+    union all
+    select distinct
+     'computeiq' as database,
+     proname as name,
+     ns.nspname as schema,
+     'function' as type
+    from pg_proc
+     join pg_namespace as ns on pronamespace = ns.oid
+    where ns.nspname ilike 'analytics'
+  
+[0m22:23:15.517354 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m22:23:15.549328 [debug] [ThreadPool]: SQL status: SELECT 3 in 0.032 seconds
+[0m22:23:15.550998 [debug] [ThreadPool]: On list_computeiq_analytics: ROLLBACK
+[0m22:23:15.551725 [debug] [ThreadPool]: On list_computeiq_analytics: Close
+[0m22:23:15.556365 [debug] [MainThread]: Using postgres connection "master"
+[0m22:23:15.557078 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m22:23:15.557599 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m22:23:15.573106 [debug] [MainThread]: SQL status: SELECT 2 in 0.015 seconds
+[0m22:23:15.574527 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c1174db3-cd8f-41fe-8d2a-cea86eda8e62', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x723cc5142030>]}
+[0m22:23:15.575253 [debug] [MainThread]: On master: ROLLBACK
+[0m22:23:15.575944 [debug] [MainThread]: On master: COMMIT
+[0m22:23:15.576375 [debug] [MainThread]: Using postgres connection "master"
+[0m22:23:15.576756 [debug] [MainThread]: On master: COMMIT
+[0m22:23:15.577400 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m22:23:15.577794 [debug] [MainThread]: On master: Close
+[0m22:23:15.583905 [debug] [Thread-1 (]: Began running node model.compute_iq.stg_instance_metrics
+[0m22:23:15.584366 [debug] [Thread-2 (]: Began running node model.compute_iq.stg_instances
+[0m22:23:15.584924 [info ] [Thread-1 (]: 1 of 3 START sql view model analytics.stg_instance_metrics ..................... [RUN]
+[0m22:23:15.585607 [info ] [Thread-2 (]: 2 of 3 START sql view model analytics.stg_instances ............................ [RUN]
+[0m22:23:15.586250 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_computeiq_analytics, now model.compute_iq.stg_instance_metrics)
+[0m22:23:15.586981 [debug] [Thread-2 (]: Acquiring new postgres connection 'model.compute_iq.stg_instances'
+[0m22:23:15.587632 [debug] [Thread-1 (]: Began compiling node model.compute_iq.stg_instance_metrics
+[0m22:23:15.588106 [debug] [Thread-2 (]: Began compiling node model.compute_iq.stg_instances
+[0m22:23:15.594100 [debug] [Thread-1 (]: Writing injected SQL for node "model.compute_iq.stg_instance_metrics"
+[0m22:23:15.595825 [debug] [Thread-2 (]: Writing injected SQL for node "model.compute_iq.stg_instances"
+[0m22:23:15.608096 [debug] [Thread-1 (]: Began executing node model.compute_iq.stg_instance_metrics
+[0m22:23:15.608605 [debug] [Thread-2 (]: Began executing node model.compute_iq.stg_instances
+[0m22:23:15.659253 [debug] [Thread-1 (]: Writing runtime sql for node "model.compute_iq.stg_instance_metrics"
+[0m22:23:15.659903 [debug] [Thread-2 (]: Writing runtime sql for node "model.compute_iq.stg_instances"
+[0m22:23:15.669813 [debug] [Thread-1 (]: Using postgres connection "model.compute_iq.stg_instance_metrics"
+[0m22:23:15.670443 [debug] [Thread-1 (]: On model.compute_iq.stg_instance_metrics: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.stg_instance_metrics"} */
+
+  create view "computeiq"."analytics"."stg_instance_metrics__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    instance_id,
+    timestamp,
+    cpu_util,
+    gpu_util
+FROM "computeiq"."raw"."instance_metrics"
+  );
+[0m22:23:15.670931 [debug] [Thread-2 (]: Using postgres connection "model.compute_iq.stg_instances"
+[0m22:23:15.671321 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:23:15.671871 [debug] [Thread-2 (]: On model.compute_iq.stg_instances: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.stg_instances"} */
+
+  create view "computeiq"."analytics"."stg_instances__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    instance_id,
+    instance_type,
+    cpu_count,
+    gpu_count,
+    hourly_cost
+FROM "computeiq"."raw"."instances"
+  );
+[0m22:23:15.672704 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m22:23:15.694154 [debug] [Thread-2 (]: SQL status: CREATE VIEW in 0.021 seconds
+[0m22:23:15.694612 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.023 seconds
+[0m22:23:15.775350 [debug] [Thread-2 (]: Using postgres connection "model.compute_iq.stg_instances"
+[0m22:23:15.777622 [debug] [Thread-1 (]: Using postgres connection "model.compute_iq.stg_instance_metrics"
+[0m22:23:15.778507 [debug] [Thread-2 (]: On model.compute_iq.stg_instances: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.stg_instances"} */
+alter table "computeiq"."analytics"."stg_instances" rename to "stg_instances__dbt_backup"
+[0m22:23:15.779206 [debug] [Thread-1 (]: On model.compute_iq.stg_instance_metrics: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.stg_instance_metrics"} */
+alter table "computeiq"."analytics"."stg_instance_metrics" rename to "stg_instance_metrics__dbt_backup"
+[0m22:23:15.780792 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m22:23:15.781459 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m22:23:15.784018 [debug] [Thread-2 (]: Using postgres connection "model.compute_iq.stg_instances"
+[0m22:23:15.786677 [debug] [Thread-1 (]: Using postgres connection "model.compute_iq.stg_instance_metrics"
+[0m22:23:15.787881 [debug] [Thread-2 (]: On model.compute_iq.stg_instances: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.stg_instances"} */
+alter table "computeiq"."analytics"."stg_instances__dbt_tmp" rename to "stg_instances"
+[0m22:23:15.789357 [debug] [Thread-1 (]: On model.compute_iq.stg_instance_metrics: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.stg_instance_metrics"} */
+alter table "computeiq"."analytics"."stg_instance_metrics__dbt_tmp" rename to "stg_instance_metrics"
+[0m22:23:15.791039 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m22:23:15.797728 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.006 seconds
+[0m22:23:15.813309 [debug] [Thread-2 (]: On model.compute_iq.stg_instances: COMMIT
+[0m22:23:15.816447 [debug] [Thread-1 (]: On model.compute_iq.stg_instance_metrics: COMMIT
+[0m22:23:15.816878 [debug] [Thread-2 (]: Using postgres connection "model.compute_iq.stg_instances"
+[0m22:23:15.817428 [debug] [Thread-1 (]: Using postgres connection "model.compute_iq.stg_instance_metrics"
+[0m22:23:15.817940 [debug] [Thread-2 (]: On model.compute_iq.stg_instances: COMMIT
+[0m22:23:15.818448 [debug] [Thread-1 (]: On model.compute_iq.stg_instance_metrics: COMMIT
+[0m22:23:15.820938 [debug] [Thread-2 (]: SQL status: COMMIT in 0.002 seconds
+[0m22:23:15.825877 [debug] [Thread-2 (]: Applying DROP to: "computeiq"."analytics"."stg_instances__dbt_backup"
+[0m22:23:15.826284 [debug] [Thread-1 (]: SQL status: COMMIT in 0.007 seconds
+[0m22:23:15.831409 [debug] [Thread-2 (]: Using postgres connection "model.compute_iq.stg_instances"
+[0m22:23:15.833053 [debug] [Thread-1 (]: Applying DROP to: "computeiq"."analytics"."stg_instance_metrics__dbt_backup"
+[0m22:23:15.833705 [debug] [Thread-2 (]: On model.compute_iq.stg_instances: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.stg_instances"} */
+drop view if exists "computeiq"."analytics"."stg_instances__dbt_backup" cascade
+[0m22:23:15.834590 [debug] [Thread-1 (]: Using postgres connection "model.compute_iq.stg_instance_metrics"
+[0m22:23:15.835749 [debug] [Thread-1 (]: On model.compute_iq.stg_instance_metrics: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.stg_instance_metrics"} */
+drop view if exists "computeiq"."analytics"."stg_instance_metrics__dbt_backup" cascade
+[0m22:23:15.838732 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.002 seconds
+[0m22:23:15.843863 [debug] [Thread-1 (]: On model.compute_iq.stg_instance_metrics: Close
+[0m22:23:15.844393 [debug] [Thread-2 (]: SQL status: DROP VIEW in 0.009 seconds
+[0m22:23:15.847386 [debug] [Thread-2 (]: On model.compute_iq.stg_instances: Close
+[0m22:23:15.847877 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c1174db3-cd8f-41fe-8d2a-cea86eda8e62', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x723cc504e150>]}
+[0m22:23:15.848476 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c1174db3-cd8f-41fe-8d2a-cea86eda8e62', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x723cc430c110>]}
+[0m22:23:15.849090 [info ] [Thread-1 (]: 1 of 3 OK created sql view model analytics.stg_instance_metrics ................ [[32mCREATE VIEW[0m in 0.26s]
+[0m22:23:15.850458 [debug] [Thread-1 (]: Finished running node model.compute_iq.stg_instance_metrics
+[0m22:23:15.849933 [info ] [Thread-2 (]: 2 of 3 OK created sql view model analytics.stg_instances ....................... [[32mCREATE VIEW[0m in 0.26s]
+[0m22:23:15.851583 [debug] [Thread-2 (]: Finished running node model.compute_iq.stg_instances
+[0m22:23:15.852476 [debug] [Thread-4 (]: Began running node model.compute_iq.int_instance_hourly_costs
+[0m22:23:15.853093 [info ] [Thread-4 (]: 3 of 3 START sql incremental model analytics.int_instance_hourly_costs ......... [RUN]
+[0m22:23:15.853983 [debug] [Thread-4 (]: Acquiring new postgres connection 'model.compute_iq.int_instance_hourly_costs'
+[0m22:23:15.854456 [debug] [Thread-4 (]: Began compiling node model.compute_iq.int_instance_hourly_costs
+[0m22:23:15.859167 [debug] [Thread-4 (]: Writing injected SQL for node "model.compute_iq.int_instance_hourly_costs"
+[0m22:23:15.872093 [debug] [Thread-4 (]: Began executing node model.compute_iq.int_instance_hourly_costs
+[0m22:23:15.916061 [debug] [Thread-4 (]: Using postgres connection "model.compute_iq.int_instance_hourly_costs"
+[0m22:23:15.916995 [debug] [Thread-4 (]: On model.compute_iq.int_instance_hourly_costs: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.int_instance_hourly_costs"} */
+
+    
+  
+    
+
+  create temporary table "int_instance_hourly_costs__dbt_tmp222315903537"
+  
+  
+    as
+  
+  (
+    
+
+SELECT
+    m.instance_id,
+    m.timestamp,
+    i.instance_type,
+    i.cpu_count,
+    i.gpu_count,
+    i.hourly_cost
+FROM "computeiq"."analytics"."stg_instance_metrics" AS m
+LEFT JOIN "computeiq"."analytics"."stg_instances" AS i ON m.instance_id = i.instance_id
+
+
+WHERE m.timestamp >= (
+    SELECT COALESCE(MAX(timestamp) - INTERVAL '3 days', '1900-01-01'::timestamptz)
+    FROM "computeiq"."analytics"."int_instance_hourly_costs"
+                    )
+
+  );
+  
+  
+[0m22:23:15.917939 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m22:23:15.986405 [debug] [Thread-4 (]: SQL status: SELECT 7300 in 0.068 seconds
+[0m22:23:15.998608 [debug] [Thread-4 (]: Using postgres connection "model.compute_iq.int_instance_hourly_costs"
+[0m22:23:15.999235 [debug] [Thread-4 (]: On model.compute_iq.int_instance_hourly_costs: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.int_instance_hourly_costs"} */
+
+      select
+          column_name,
+          data_type,
+          character_maximum_length,
+          numeric_precision,
+          numeric_scale
+
+      from INFORMATION_SCHEMA.columns
+      where table_name = 'int_instance_hourly_costs__dbt_tmp222315903537'
+        
+      order by ordinal_position
+
+  
+[0m22:23:16.012836 [debug] [Thread-4 (]: SQL status: SELECT 6 in 0.013 seconds
+[0m22:23:16.017009 [debug] [Thread-4 (]: Using postgres connection "model.compute_iq.int_instance_hourly_costs"
+[0m22:23:16.017563 [debug] [Thread-4 (]: On model.compute_iq.int_instance_hourly_costs: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.int_instance_hourly_costs"} */
+
+      select
+          column_name,
+          data_type,
+          character_maximum_length,
+          numeric_precision,
+          numeric_scale
+
+      from "computeiq".INFORMATION_SCHEMA.columns
+      where table_name = 'int_instance_hourly_costs'
+        
+        and table_schema = 'analytics'
+        
+      order by ordinal_position
+
+  
+[0m22:23:16.020849 [debug] [Thread-4 (]: SQL status: SELECT 6 in 0.003 seconds
+[0m22:23:16.030611 [debug] [Thread-4 (]: Using postgres connection "model.compute_iq.int_instance_hourly_costs"
+[0m22:23:16.031181 [debug] [Thread-4 (]: On model.compute_iq.int_instance_hourly_costs: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.int_instance_hourly_costs"} */
+
+      select
+          column_name,
+          data_type,
+          character_maximum_length,
+          numeric_precision,
+          numeric_scale
+
+      from "computeiq".INFORMATION_SCHEMA.columns
+      where table_name = 'int_instance_hourly_costs'
+        
+        and table_schema = 'analytics'
+        
+      order by ordinal_position
+
+  
+[0m22:23:16.033514 [debug] [Thread-4 (]: SQL status: SELECT 6 in 0.002 seconds
+[0m22:23:16.044141 [debug] [Thread-4 (]: Writing runtime sql for node "model.compute_iq.int_instance_hourly_costs"
+[0m22:23:16.056527 [debug] [Thread-4 (]: Using postgres connection "model.compute_iq.int_instance_hourly_costs"
+[0m22:23:16.057018 [debug] [Thread-4 (]: On model.compute_iq.int_instance_hourly_costs: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.int_instance_hourly_costs"} */
+
+      
+        delete from "computeiq"."analytics"."int_instance_hourly_costs" as DBT_INTERNAL_DEST
+        where (instance_id, timestamp) in (
+            select distinct instance_id, timestamp
+            from "int_instance_hourly_costs__dbt_tmp222315903537" as DBT_INTERNAL_SOURCE
+        );
+
+    
+
+    insert into "computeiq"."analytics"."int_instance_hourly_costs" ("instance_id", "timestamp", "instance_type", "cpu_count", "gpu_count", "hourly_cost")
+    (
+        select "instance_id", "timestamp", "instance_type", "cpu_count", "gpu_count", "hourly_cost"
+        from "int_instance_hourly_costs__dbt_tmp222315903537"
+    )
+  
+[0m22:23:16.090564 [debug] [Thread-4 (]: SQL status: INSERT 0 7300 in 0.033 seconds
+[0m22:23:16.093528 [debug] [Thread-4 (]: On model.compute_iq.int_instance_hourly_costs: COMMIT
+[0m22:23:16.094250 [debug] [Thread-4 (]: Using postgres connection "model.compute_iq.int_instance_hourly_costs"
+[0m22:23:16.094748 [debug] [Thread-4 (]: On model.compute_iq.int_instance_hourly_costs: COMMIT
+[0m22:23:16.106352 [debug] [Thread-4 (]: SQL status: COMMIT in 0.011 seconds
+[0m22:23:16.107493 [debug] [Thread-4 (]: On model.compute_iq.int_instance_hourly_costs: Close
+[0m22:23:16.108358 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'c1174db3-cd8f-41fe-8d2a-cea86eda8e62', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x723cc51e33b0>]}
+[0m22:23:16.109178 [info ] [Thread-4 (]: 3 of 3 OK created sql incremental model analytics.int_instance_hourly_costs .... [[32mINSERT 0 7300[0m in 0.25s]
+[0m22:23:16.110007 [debug] [Thread-4 (]: Finished running node model.compute_iq.int_instance_hourly_costs
+[0m22:23:16.112679 [debug] [MainThread]: On master: COMMIT
+[0m22:23:16.113322 [debug] [MainThread]: Using postgres connection "master"
+[0m22:23:16.113762 [debug] [MainThread]: On master: COMMIT
+[0m22:23:16.114216 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m22:23:16.122938 [debug] [MainThread]: SQL status: COMMIT in 0.009 seconds
+[0m22:23:16.123531 [debug] [MainThread]: On master: Close
+[0m22:23:16.124210 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m22:23:16.124625 [debug] [MainThread]: Connection 'model.compute_iq.stg_instance_metrics' was properly closed.
+[0m22:23:16.125002 [debug] [MainThread]: Connection 'model.compute_iq.stg_instances' was properly closed.
+[0m22:23:16.125384 [debug] [MainThread]: Connection 'model.compute_iq.int_instance_hourly_costs' was properly closed.
+[0m22:23:16.125947 [info ] [MainThread]: 
+[0m22:23:16.126511 [info ] [MainThread]: Finished running 1 incremental model, 2 view models in 0 hours 0 minutes and 0.69 seconds (0.69s).
+[0m22:23:16.127670 [debug] [MainThread]: Command end result
+[0m22:23:16.172698 [debug] [MainThread]: Wrote artifact WritableManifest to /app/target/manifest.json
+[0m22:23:16.177674 [debug] [MainThread]: Wrote artifact SemanticManifest to /app/target/semantic_manifest.json
+[0m22:23:16.182530 [debug] [MainThread]: Wrote artifact OsiDocument to /app/target/osi_document.json
+[0m22:23:16.199992 [debug] [MainThread]: Wrote artifact RunExecutionResult to /app/target/run_results.json
+[0m22:23:16.200463 [info ] [MainThread]: 
+[0m22:23:16.200993 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m22:23:16.201512 [info ] [MainThread]: 
+[0m22:23:16.202071 [info ] [MainThread]: Done. PASS=3 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=3
+[0m22:23:16.203352 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 2.9373813, "process_in_blocks": "80", "process_kernel_time": 0.20752, "process_mem_max_rss": "145332", "process_out_blocks": "2200", "process_user_time": 3.759314}
+[0m22:23:16.203980 [debug] [MainThread]: Command `dbt run` succeeded at 22:23:16.203874 after 2.94 seconds
+[0m22:23:16.204488 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x723ccb2effe0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x723ccd8cfe90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x723cc504d190>]}
+[0m22:23:16.204982 [debug] [MainThread]: Flushing usage events
+[0m22:23:16.622425 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:33:28.781992 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x752792cb1220>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x752792e86b40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x752794921f40>]}
+
+
+============================== 22:33:28.790524 | ab5fd942-d23e-4f1d-bc58-5cdc3497c677 ==============================
+[0m22:33:28.790524 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m22:33:28.791374 [debug] [MainThread]: running dbt with arguments {'quiet': 'False', 'introspect': 'True', 'invocation_command': 'dbt run --project-dir /app --profiles-dir /app', 'cache_selected_only': 'False', 'profiles_dir': '/app', 'fail_fast': 'False', 'use_colors': 'True', 'debug': 'False', 'indirect_selection': 'eager', 'write_json': 'True', 'log_path': '/app/logs', 'log_cache_events': 'False', 'hints_enabled': 'True', 'maximum_seed_size_mib': '1', 'log_format': 'default', 'partial_parse': 'True', 'warn_error': 'None', 'empty': 'False', 'target_path': 'None', 'no_print': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'printer_width': '80', 'version_check': 'True', 'use_experimental_parser': 'False', 'send_anonymous_usage_stats': 'True'}
+[0m22:33:28.792039 [debug] [MainThread]: Tracking: tracking
+[0m22:33:29.016950 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'ab5fd942-d23e-4f1d-bc58-5cdc3497c677', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7527944ae060>]}
+[0m22:33:29.077408 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'ab5fd942-d23e-4f1d-bc58-5cdc3497c677', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7527915d4b90>]}
+[0m22:33:29.079649 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m22:33:29.171606 [debug] [MainThread]: checksum: a8c4bb450c464653e70ec0b788c367d1ac1c8630300c0abccba44bfa19b065b0, vars: {}, profile: compute_iq, target: dev, version: 1.13.0b1
+[0m22:33:29.393516 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m22:33:29.394165 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m22:33:29.394578 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m22:33:29.411080 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'ab5fd942-d23e-4f1d-bc58-5cdc3497c677', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75279035de50>]}
+[0m22:33:29.558907 [debug] [MainThread]: Wrote artifact WritableManifest to /app/target/manifest.json
+[0m22:33:29.564546 [debug] [MainThread]: Wrote artifact SemanticManifest to /app/target/semantic_manifest.json
+[0m22:33:29.590502 [debug] [MainThread]: Wrote artifact OsiDocument to /app/target/osi_document.json
+[0m22:33:29.616870 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'ab5fd942-d23e-4f1d-bc58-5cdc3497c677', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75278f3c59d0>]}
+[0m22:33:29.617516 [info ] [MainThread]: Found 4 models, 6 data tests, 2 sources, 480 macros
+[0m22:33:29.618365 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'ab5fd942-d23e-4f1d-bc58-5cdc3497c677', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x752790386900>]}
+[0m22:33:29.622237 [info ] [MainThread]: 
+[0m22:33:29.622798 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m22:33:29.623420 [info ] [MainThread]: 
+[0m22:33:29.624441 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m22:33:29.628634 [debug] [ThreadPool]: Acquiring new postgres connection 'list_computeiq'
+[0m22:33:29.738478 [debug] [ThreadPool]: Using postgres connection "list_computeiq"
+[0m22:33:29.739290 [debug] [ThreadPool]: On list_computeiq: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "connection_name": "list_computeiq"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m22:33:29.739967 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m22:33:29.787892 [debug] [ThreadPool]: SQL status: SELECT 8 in 0.048 seconds
+[0m22:33:29.792166 [debug] [ThreadPool]: On list_computeiq: Close
+[0m22:33:29.794784 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_computeiq, now list_computeiq_analytics)
+[0m22:33:29.800521 [debug] [ThreadPool]: Using postgres connection "list_computeiq_analytics"
+[0m22:33:29.801219 [debug] [ThreadPool]: On list_computeiq_analytics: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "connection_name": "list_computeiq_analytics"} */
+select
+      'computeiq' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'analytics'
+    union all
+    select
+      'computeiq' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'analytics'
+    union all
+    select
+      'computeiq' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'analytics'
+    union all
+    select distinct
+     'computeiq' as database,
+     proname as name,
+     ns.nspname as schema,
+     'function' as type
+    from pg_proc
+     join pg_namespace as ns on pronamespace = ns.oid
+    where ns.nspname ilike 'analytics'
+  
+[0m22:33:29.801732 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m22:33:29.821317 [debug] [ThreadPool]: SQL status: SELECT 3 in 0.020 seconds
+[0m22:33:29.822879 [debug] [ThreadPool]: On list_computeiq_analytics: ROLLBACK
+[0m22:33:29.823705 [debug] [ThreadPool]: On list_computeiq_analytics: Close
+[0m22:33:29.827809 [debug] [MainThread]: Using postgres connection "master"
+[0m22:33:29.828378 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m22:33:29.828863 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m22:33:29.841953 [debug] [MainThread]: SQL status: SELECT 2 in 0.013 seconds
+[0m22:33:29.844554 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'ab5fd942-d23e-4f1d-bc58-5cdc3497c677', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75278fb6f200>]}
+[0m22:33:29.845469 [debug] [MainThread]: On master: ROLLBACK
+[0m22:33:29.846192 [debug] [MainThread]: On master: COMMIT
+[0m22:33:29.846763 [debug] [MainThread]: Using postgres connection "master"
+[0m22:33:29.847366 [debug] [MainThread]: On master: COMMIT
+[0m22:33:29.847968 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m22:33:29.848339 [debug] [MainThread]: On master: Close
+[0m22:33:29.855313 [debug] [Thread-1 (]: Began running node model.compute_iq.stg_instance_metrics
+[0m22:33:29.855752 [debug] [Thread-2 (]: Began running node model.compute_iq.stg_instances
+[0m22:33:29.856433 [info ] [Thread-1 (]: 1 of 3 START sql view model analytics.stg_instance_metrics ..................... [RUN]
+[0m22:33:29.857086 [info ] [Thread-2 (]: 2 of 3 START sql view model analytics.stg_instances ............................ [RUN]
+[0m22:33:29.857809 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_computeiq_analytics, now model.compute_iq.stg_instance_metrics)
+[0m22:33:29.858545 [debug] [Thread-2 (]: Acquiring new postgres connection 'model.compute_iq.stg_instances'
+[0m22:33:29.859127 [debug] [Thread-1 (]: Began compiling node model.compute_iq.stg_instance_metrics
+[0m22:33:29.859675 [debug] [Thread-2 (]: Began compiling node model.compute_iq.stg_instances
+[0m22:33:29.865755 [debug] [Thread-1 (]: Writing injected SQL for node "model.compute_iq.stg_instance_metrics"
+[0m22:33:29.867716 [debug] [Thread-2 (]: Writing injected SQL for node "model.compute_iq.stg_instances"
+[0m22:33:29.872744 [debug] [Thread-1 (]: Began executing node model.compute_iq.stg_instance_metrics
+[0m22:33:29.879502 [debug] [Thread-2 (]: Began executing node model.compute_iq.stg_instances
+[0m22:33:29.920278 [debug] [Thread-2 (]: Writing runtime sql for node "model.compute_iq.stg_instances"
+[0m22:33:29.922996 [debug] [Thread-1 (]: Writing runtime sql for node "model.compute_iq.stg_instance_metrics"
+[0m22:33:29.927423 [debug] [Thread-2 (]: Using postgres connection "model.compute_iq.stg_instances"
+[0m22:33:29.928473 [debug] [Thread-2 (]: On model.compute_iq.stg_instances: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.stg_instances"} */
+
+  create view "computeiq"."analytics"."stg_instances__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    instance_id,
+    instance_type,
+    cpu_count,
+    gpu_count,
+    hourly_cost
+FROM "computeiq"."raw"."instances"
+  );
+[0m22:33:29.929533 [debug] [Thread-1 (]: Using postgres connection "model.compute_iq.stg_instance_metrics"
+[0m22:33:29.929959 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m22:33:29.930679 [debug] [Thread-1 (]: On model.compute_iq.stg_instance_metrics: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.stg_instance_metrics"} */
+
+  create view "computeiq"."analytics"."stg_instance_metrics__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    instance_id,
+    timestamp,
+    cpu_util,
+    gpu_util
+FROM "computeiq"."raw"."instance_metrics"
+  );
+[0m22:33:29.931869 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:33:29.947719 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.016 seconds
+[0m22:33:29.948169 [debug] [Thread-2 (]: SQL status: CREATE VIEW in 0.018 seconds
+[0m22:33:29.953558 [debug] [Thread-1 (]: Using postgres connection "model.compute_iq.stg_instance_metrics"
+[0m22:33:29.955994 [debug] [Thread-2 (]: Using postgres connection "model.compute_iq.stg_instances"
+[0m22:33:29.956573 [debug] [Thread-1 (]: On model.compute_iq.stg_instance_metrics: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.stg_instance_metrics"} */
+alter table "computeiq"."analytics"."stg_instance_metrics" rename to "stg_instance_metrics__dbt_backup"
+[0m22:33:29.957129 [debug] [Thread-2 (]: On model.compute_iq.stg_instances: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.stg_instances"} */
+alter table "computeiq"."analytics"."stg_instances" rename to "stg_instances__dbt_backup"
+[0m22:33:29.958001 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m22:33:29.958354 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m22:33:29.960273 [debug] [Thread-1 (]: Using postgres connection "model.compute_iq.stg_instance_metrics"
+[0m22:33:29.962498 [debug] [Thread-2 (]: Using postgres connection "model.compute_iq.stg_instances"
+[0m22:33:29.963185 [debug] [Thread-1 (]: On model.compute_iq.stg_instance_metrics: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.stg_instance_metrics"} */
+alter table "computeiq"."analytics"."stg_instance_metrics__dbt_tmp" rename to "stg_instance_metrics"
+[0m22:33:29.963767 [debug] [Thread-2 (]: On model.compute_iq.stg_instances: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.stg_instances"} */
+alter table "computeiq"."analytics"."stg_instances__dbt_tmp" rename to "stg_instances"
+[0m22:33:29.964572 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m22:33:29.964917 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m22:33:29.988170 [debug] [Thread-2 (]: On model.compute_iq.stg_instances: COMMIT
+[0m22:33:29.988700 [debug] [Thread-1 (]: On model.compute_iq.stg_instance_metrics: COMMIT
+[0m22:33:29.989050 [debug] [Thread-2 (]: Using postgres connection "model.compute_iq.stg_instances"
+[0m22:33:29.989616 [debug] [Thread-1 (]: Using postgres connection "model.compute_iq.stg_instance_metrics"
+[0m22:33:29.990231 [debug] [Thread-2 (]: On model.compute_iq.stg_instances: COMMIT
+[0m22:33:29.990794 [debug] [Thread-1 (]: On model.compute_iq.stg_instance_metrics: COMMIT
+[0m22:33:29.996635 [debug] [Thread-2 (]: SQL status: COMMIT in 0.005 seconds
+[0m22:33:29.997456 [debug] [Thread-1 (]: SQL status: COMMIT in 0.006 seconds
+[0m22:33:30.002595 [debug] [Thread-2 (]: Applying DROP to: "computeiq"."analytics"."stg_instances__dbt_backup"
+[0m22:33:30.006871 [debug] [Thread-1 (]: Applying DROP to: "computeiq"."analytics"."stg_instance_metrics__dbt_backup"
+[0m22:33:30.012224 [debug] [Thread-2 (]: Using postgres connection "model.compute_iq.stg_instances"
+[0m22:33:30.013088 [debug] [Thread-1 (]: Using postgres connection "model.compute_iq.stg_instance_metrics"
+[0m22:33:30.013653 [debug] [Thread-2 (]: On model.compute_iq.stg_instances: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.stg_instances"} */
+drop view if exists "computeiq"."analytics"."stg_instances__dbt_backup" cascade
+[0m22:33:30.014299 [debug] [Thread-1 (]: On model.compute_iq.stg_instance_metrics: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.stg_instance_metrics"} */
+drop view if exists "computeiq"."analytics"."stg_instance_metrics__dbt_backup" cascade
+[0m22:33:30.016796 [debug] [Thread-2 (]: SQL status: DROP VIEW in 0.002 seconds
+[0m22:33:30.019186 [debug] [Thread-2 (]: On model.compute_iq.stg_instances: Close
+[0m22:33:30.019964 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.005 seconds
+[0m22:33:30.022883 [debug] [Thread-1 (]: On model.compute_iq.stg_instance_metrics: Close
+[0m22:33:30.023841 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'ab5fd942-d23e-4f1d-bc58-5cdc3497c677', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7527944ad340>]}
+[0m22:33:30.024200 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'ab5fd942-d23e-4f1d-bc58-5cdc3497c677', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7527943ac080>]}
+[0m22:33:30.024804 [info ] [Thread-2 (]: 2 of 3 OK created sql view model analytics.stg_instances ....................... [[32mCREATE VIEW[0m in 0.16s]
+[0m22:33:30.025645 [info ] [Thread-1 (]: 1 of 3 OK created sql view model analytics.stg_instance_metrics ................ [[32mCREATE VIEW[0m in 0.17s]
+[0m22:33:30.026460 [debug] [Thread-2 (]: Finished running node model.compute_iq.stg_instances
+[0m22:33:30.027147 [debug] [Thread-1 (]: Finished running node model.compute_iq.stg_instance_metrics
+[0m22:33:30.028685 [debug] [Thread-4 (]: Began running node model.compute_iq.int_instance_hourly_costs
+[0m22:33:30.029310 [info ] [Thread-4 (]: 3 of 3 START sql incremental model analytics.int_instance_hourly_costs ......... [RUN]
+[0m22:33:30.030078 [debug] [Thread-4 (]: Acquiring new postgres connection 'model.compute_iq.int_instance_hourly_costs'
+[0m22:33:30.030553 [debug] [Thread-4 (]: Began compiling node model.compute_iq.int_instance_hourly_costs
+[0m22:33:30.038307 [debug] [Thread-4 (]: Writing injected SQL for node "model.compute_iq.int_instance_hourly_costs"
+[0m22:33:30.044917 [debug] [Thread-4 (]: Began executing node model.compute_iq.int_instance_hourly_costs
+[0m22:33:30.080317 [debug] [Thread-4 (]: Using postgres connection "model.compute_iq.int_instance_hourly_costs"
+[0m22:33:30.081127 [debug] [Thread-4 (]: On model.compute_iq.int_instance_hourly_costs: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.int_instance_hourly_costs"} */
+
+    
+  
+    
+
+  create temporary table "int_instance_hourly_costs__dbt_tmp223330067232"
+  
+  
+    as
+  
+  (
+    
+
+SELECT
+    m.instance_id,
+    m.timestamp,
+    i.instance_type,
+    i.cpu_count,
+    i.gpu_count,
+    i.hourly_cost
+FROM "computeiq"."analytics"."stg_instance_metrics" AS m
+LEFT JOIN "computeiq"."analytics"."stg_instances" AS i ON m.instance_id = i.instance_id
+
+
+WHERE m.timestamp >= (
+    SELECT COALESCE(MAX(timestamp) - INTERVAL '3 days', '1900-01-01'::timestamptz)
+    FROM "computeiq"."analytics"."int_instance_hourly_costs"
+                    )
+
+  );
+  
+  
+[0m22:33:30.081661 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m22:33:30.109383 [debug] [Thread-4 (]: SQL status: SELECT 7300 in 0.028 seconds
+[0m22:33:30.121630 [debug] [Thread-4 (]: Using postgres connection "model.compute_iq.int_instance_hourly_costs"
+[0m22:33:30.122356 [debug] [Thread-4 (]: On model.compute_iq.int_instance_hourly_costs: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.int_instance_hourly_costs"} */
+
+      select
+          column_name,
+          data_type,
+          character_maximum_length,
+          numeric_precision,
+          numeric_scale
+
+      from INFORMATION_SCHEMA.columns
+      where table_name = 'int_instance_hourly_costs__dbt_tmp223330067232'
+        
+      order by ordinal_position
+
+  
+[0m22:33:30.127461 [debug] [Thread-4 (]: SQL status: SELECT 6 in 0.005 seconds
+[0m22:33:30.131506 [debug] [Thread-4 (]: Using postgres connection "model.compute_iq.int_instance_hourly_costs"
+[0m22:33:30.132032 [debug] [Thread-4 (]: On model.compute_iq.int_instance_hourly_costs: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.int_instance_hourly_costs"} */
+
+      select
+          column_name,
+          data_type,
+          character_maximum_length,
+          numeric_precision,
+          numeric_scale
+
+      from "computeiq".INFORMATION_SCHEMA.columns
+      where table_name = 'int_instance_hourly_costs'
+        
+        and table_schema = 'analytics'
+        
+      order by ordinal_position
+
+  
+[0m22:33:30.134619 [debug] [Thread-4 (]: SQL status: SELECT 6 in 0.002 seconds
+[0m22:33:30.144297 [debug] [Thread-4 (]: Using postgres connection "model.compute_iq.int_instance_hourly_costs"
+[0m22:33:30.144861 [debug] [Thread-4 (]: On model.compute_iq.int_instance_hourly_costs: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.int_instance_hourly_costs"} */
+
+      select
+          column_name,
+          data_type,
+          character_maximum_length,
+          numeric_precision,
+          numeric_scale
+
+      from "computeiq".INFORMATION_SCHEMA.columns
+      where table_name = 'int_instance_hourly_costs'
+        
+        and table_schema = 'analytics'
+        
+      order by ordinal_position
+
+  
+[0m22:33:30.147113 [debug] [Thread-4 (]: SQL status: SELECT 6 in 0.002 seconds
+[0m22:33:30.157876 [debug] [Thread-4 (]: Writing runtime sql for node "model.compute_iq.int_instance_hourly_costs"
+[0m22:33:30.165961 [debug] [Thread-4 (]: Using postgres connection "model.compute_iq.int_instance_hourly_costs"
+[0m22:33:30.166765 [debug] [Thread-4 (]: On model.compute_iq.int_instance_hourly_costs: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.int_instance_hourly_costs"} */
+
+      
+        delete from "computeiq"."analytics"."int_instance_hourly_costs" as DBT_INTERNAL_DEST
+        where (instance_id, timestamp) in (
+            select distinct instance_id, timestamp
+            from "int_instance_hourly_costs__dbt_tmp223330067232" as DBT_INTERNAL_SOURCE
+        );
+
+    
+
+    insert into "computeiq"."analytics"."int_instance_hourly_costs" ("instance_id", "timestamp", "instance_type", "cpu_count", "gpu_count", "hourly_cost")
+    (
+        select "instance_id", "timestamp", "instance_type", "cpu_count", "gpu_count", "hourly_cost"
+        from "int_instance_hourly_costs__dbt_tmp223330067232"
+    )
+  
+[0m22:33:30.193306 [debug] [Thread-4 (]: SQL status: INSERT 0 7300 in 0.026 seconds
+[0m22:33:30.195164 [debug] [Thread-4 (]: On model.compute_iq.int_instance_hourly_costs: COMMIT
+[0m22:33:30.195757 [debug] [Thread-4 (]: Using postgres connection "model.compute_iq.int_instance_hourly_costs"
+[0m22:33:30.196225 [debug] [Thread-4 (]: On model.compute_iq.int_instance_hourly_costs: COMMIT
+[0m22:33:30.204522 [debug] [Thread-4 (]: SQL status: COMMIT in 0.008 seconds
+[0m22:33:30.205528 [debug] [Thread-4 (]: On model.compute_iq.int_instance_hourly_costs: Close
+[0m22:33:30.206296 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'ab5fd942-d23e-4f1d-bc58-5cdc3497c677', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7527907e5f10>]}
+[0m22:33:30.207196 [info ] [Thread-4 (]: 3 of 3 OK created sql incremental model analytics.int_instance_hourly_costs .... [[32mINSERT 0 7300[0m in 0.18s]
+[0m22:33:30.208035 [debug] [Thread-4 (]: Finished running node model.compute_iq.int_instance_hourly_costs
+[0m22:33:30.211190 [debug] [MainThread]: On master: COMMIT
+[0m22:33:30.212432 [debug] [MainThread]: Using postgres connection "master"
+[0m22:33:30.213261 [debug] [MainThread]: On master: COMMIT
+[0m22:33:30.213846 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m22:33:30.223439 [debug] [MainThread]: SQL status: COMMIT in 0.010 seconds
+[0m22:33:30.224030 [debug] [MainThread]: On master: Close
+[0m22:33:30.224678 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m22:33:30.225132 [debug] [MainThread]: Connection 'model.compute_iq.stg_instance_metrics' was properly closed.
+[0m22:33:30.225574 [debug] [MainThread]: Connection 'model.compute_iq.stg_instances' was properly closed.
+[0m22:33:30.225972 [debug] [MainThread]: Connection 'model.compute_iq.int_instance_hourly_costs' was properly closed.
+[0m22:33:30.226519 [info ] [MainThread]: 
+[0m22:33:30.227048 [info ] [MainThread]: Finished running 1 incremental model, 2 view models in 0 hours 0 minutes and 0.60 seconds (0.60s).
+[0m22:33:30.228631 [debug] [MainThread]: Command end result
+[0m22:33:30.279562 [debug] [MainThread]: Wrote artifact WritableManifest to /app/target/manifest.json
+[0m22:33:30.284535 [debug] [MainThread]: Wrote artifact SemanticManifest to /app/target/semantic_manifest.json
+[0m22:33:30.289168 [debug] [MainThread]: Wrote artifact OsiDocument to /app/target/osi_document.json
+[0m22:33:30.298686 [debug] [MainThread]: Wrote artifact RunExecutionResult to /app/target/run_results.json
+[0m22:33:30.299091 [info ] [MainThread]: 
+[0m22:33:30.299624 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m22:33:30.300127 [info ] [MainThread]: 
+[0m22:33:30.300689 [info ] [MainThread]: Done. PASS=3 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=3
+[0m22:33:30.302497 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 1.6100585, "process_in_blocks": "128256", "process_kernel_time": 0.429488, "process_mem_max_rss": "134796", "process_out_blocks": "2200", "process_user_time": 2.729456}
+[0m22:33:30.303113 [debug] [MainThread]: Command `dbt run` succeeded at 22:33:30.303004 after 1.61 seconds
+[0m22:33:30.303569 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7527915d0320>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75278fb34050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7527927bf620>]}
+[0m22:33:30.304038 [debug] [MainThread]: Flushing usage events
+[0m22:33:30.727609 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m22:59:50.331779 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70c43c03d3d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70c43b6783b0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70c43b8dfcb0>]}
+
+
+============================== 22:59:50.339604 | 3dd83037-fd58-4d99-b082-1fd357cbbcd6 ==============================
+[0m22:59:50.339604 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m22:59:50.340298 [debug] [MainThread]: running dbt with arguments {'use_experimental_parser': 'False', 'printer_width': '80', 'log_path': '/app/logs', 'fail_fast': 'False', 'send_anonymous_usage_stats': 'True', 'log_cache_events': 'False', 'write_json': 'True', 'profiles_dir': '/app', 'no_print': 'None', 'warn_error': 'None', 'cache_selected_only': 'False', 'invocation_command': 'dbt run --project-dir /app --profiles-dir /app', 'introspect': 'True', 'indirect_selection': 'eager', 'debug': 'False', 'static_parser': 'True', 'target_path': 'None', 'quiet': 'False', 'use_colors': 'True', 'maximum_seed_size_mib': '1', 'hints_enabled': 'True', 'log_format': 'default', 'empty': 'False', 'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'version_check': 'True'}
+[0m22:59:50.340891 [debug] [MainThread]: Tracking: tracking
+[0m22:59:50.561672 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '3dd83037-fd58-4d99-b082-1fd357cbbcd6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70c43b477cb0>]}
+[0m22:59:50.624769 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '3dd83037-fd58-4d99-b082-1fd357cbbcd6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70c43b477e30>]}
+[0m22:59:50.626626 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m22:59:50.703067 [debug] [MainThread]: checksum: a8c4bb450c464653e70ec0b788c367d1ac1c8630300c0abccba44bfa19b065b0, vars: {}, profile: compute_iq, target: dev, version: 1.13.0b1
+[0m22:59:50.939952 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m22:59:50.940681 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m22:59:50.941268 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m22:59:50.954550 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '3dd83037-fd58-4d99-b082-1fd357cbbcd6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70c4397619a0>]}
+[0m22:59:51.109624 [debug] [MainThread]: Wrote artifact WritableManifest to /app/target/manifest.json
+[0m22:59:51.115915 [debug] [MainThread]: Wrote artifact SemanticManifest to /app/target/semantic_manifest.json
+[0m22:59:51.142400 [debug] [MainThread]: Wrote artifact OsiDocument to /app/target/osi_document.json
+[0m22:59:51.167960 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '3dd83037-fd58-4d99-b082-1fd357cbbcd6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70c43879d8b0>]}
+[0m22:59:51.168669 [info ] [MainThread]: Found 4 models, 6 data tests, 2 sources, 480 macros
+[0m22:59:51.169432 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '3dd83037-fd58-4d99-b082-1fd357cbbcd6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70c43973a150>]}
+[0m22:59:51.171977 [info ] [MainThread]: 
+[0m22:59:51.172506 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m22:59:51.172966 [info ] [MainThread]: 
+[0m22:59:51.173708 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m22:59:51.177903 [debug] [ThreadPool]: Acquiring new postgres connection 'list_computeiq'
+[0m22:59:51.291526 [debug] [ThreadPool]: Using postgres connection "list_computeiq"
+[0m22:59:51.292192 [debug] [ThreadPool]: On list_computeiq: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "connection_name": "list_computeiq"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m22:59:51.292660 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m22:59:51.315922 [debug] [ThreadPool]: SQL status: SELECT 8 in 0.023 seconds
+[0m22:59:51.317712 [debug] [ThreadPool]: On list_computeiq: Close
+[0m22:59:51.319792 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_computeiq, now list_computeiq_analytics)
+[0m22:59:51.325192 [debug] [ThreadPool]: Using postgres connection "list_computeiq_analytics"
+[0m22:59:51.325740 [debug] [ThreadPool]: On list_computeiq_analytics: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "connection_name": "list_computeiq_analytics"} */
+select
+      'computeiq' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'analytics'
+    union all
+    select
+      'computeiq' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'analytics'
+    union all
+    select
+      'computeiq' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'analytics'
+    union all
+    select distinct
+     'computeiq' as database,
+     proname as name,
+     ns.nspname as schema,
+     'function' as type
+    from pg_proc
+     join pg_namespace as ns on pronamespace = ns.oid
+    where ns.nspname ilike 'analytics'
+  
+[0m22:59:51.326264 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m22:59:51.338491 [debug] [ThreadPool]: SQL status: SELECT 3 in 0.012 seconds
+[0m22:59:51.340349 [debug] [ThreadPool]: On list_computeiq_analytics: ROLLBACK
+[0m22:59:51.341054 [debug] [ThreadPool]: On list_computeiq_analytics: Close
+[0m22:59:51.345345 [debug] [MainThread]: Using postgres connection "master"
+[0m22:59:51.345943 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m22:59:51.346480 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m22:59:51.358919 [debug] [MainThread]: SQL status: SELECT 2 in 0.012 seconds
+[0m22:59:51.360389 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '3dd83037-fd58-4d99-b082-1fd357cbbcd6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70c438f1fb90>]}
+[0m22:59:51.361022 [debug] [MainThread]: On master: ROLLBACK
+[0m22:59:51.361612 [debug] [MainThread]: On master: COMMIT
+[0m22:59:51.362047 [debug] [MainThread]: Using postgres connection "master"
+[0m22:59:51.362400 [debug] [MainThread]: On master: COMMIT
+[0m22:59:51.362979 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m22:59:51.363401 [debug] [MainThread]: On master: Close
+[0m22:59:51.370776 [debug] [Thread-1 (]: Began running node model.compute_iq.stg_instance_metrics
+[0m22:59:51.371238 [debug] [Thread-2 (]: Began running node model.compute_iq.stg_instances
+[0m22:59:51.371802 [info ] [Thread-1 (]: 1 of 3 START sql view model analytics.stg_instance_metrics ..................... [RUN]
+[0m22:59:51.372457 [info ] [Thread-2 (]: 2 of 3 START sql view model analytics.stg_instances ............................ [RUN]
+[0m22:59:51.373330 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_computeiq_analytics, now model.compute_iq.stg_instance_metrics)
+[0m22:59:51.374067 [debug] [Thread-2 (]: Acquiring new postgres connection 'model.compute_iq.stg_instances'
+[0m22:59:51.374594 [debug] [Thread-1 (]: Began compiling node model.compute_iq.stg_instance_metrics
+[0m22:59:51.375083 [debug] [Thread-2 (]: Began compiling node model.compute_iq.stg_instances
+[0m22:59:51.381011 [debug] [Thread-1 (]: Writing injected SQL for node "model.compute_iq.stg_instance_metrics"
+[0m22:59:51.382921 [debug] [Thread-2 (]: Writing injected SQL for node "model.compute_iq.stg_instances"
+[0m22:59:51.387528 [debug] [Thread-1 (]: Began executing node model.compute_iq.stg_instance_metrics
+[0m22:59:51.393517 [debug] [Thread-2 (]: Began executing node model.compute_iq.stg_instances
+[0m22:59:51.434959 [debug] [Thread-2 (]: Writing runtime sql for node "model.compute_iq.stg_instances"
+[0m22:59:51.435564 [debug] [Thread-1 (]: Writing runtime sql for node "model.compute_iq.stg_instance_metrics"
+[0m22:59:51.440021 [debug] [Thread-2 (]: Using postgres connection "model.compute_iq.stg_instances"
+[0m22:59:51.440568 [debug] [Thread-2 (]: On model.compute_iq.stg_instances: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.stg_instances"} */
+
+  create view "computeiq"."analytics"."stg_instances__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    instance_id,
+    instance_type,
+    cpu_count,
+    gpu_count,
+    hourly_cost
+FROM "computeiq"."raw"."instances"
+  );
+[0m22:59:51.441070 [debug] [Thread-1 (]: Using postgres connection "model.compute_iq.stg_instance_metrics"
+[0m22:59:51.441434 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m22:59:51.441984 [debug] [Thread-1 (]: On model.compute_iq.stg_instance_metrics: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.stg_instance_metrics"} */
+
+  create view "computeiq"."analytics"."stg_instance_metrics__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    instance_id,
+    timestamp,
+    cpu_util,
+    gpu_util
+FROM "computeiq"."raw"."instance_metrics"
+  );
+[0m22:59:51.442809 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m22:59:51.459693 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.017 seconds
+[0m22:59:51.460136 [debug] [Thread-2 (]: SQL status: CREATE VIEW in 0.019 seconds
+[0m22:59:51.466031 [debug] [Thread-1 (]: Using postgres connection "model.compute_iq.stg_instance_metrics"
+[0m22:59:51.468160 [debug] [Thread-2 (]: Using postgres connection "model.compute_iq.stg_instances"
+[0m22:59:51.468780 [debug] [Thread-1 (]: On model.compute_iq.stg_instance_metrics: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.stg_instance_metrics"} */
+alter table "computeiq"."analytics"."stg_instance_metrics" rename to "stg_instance_metrics__dbt_backup"
+[0m22:59:51.469323 [debug] [Thread-2 (]: On model.compute_iq.stg_instances: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.stg_instances"} */
+alter table "computeiq"."analytics"."stg_instances" rename to "stg_instances__dbt_backup"
+[0m22:59:51.470235 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m22:59:51.470580 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m22:59:51.472559 [debug] [Thread-1 (]: Using postgres connection "model.compute_iq.stg_instance_metrics"
+[0m22:59:51.474831 [debug] [Thread-2 (]: Using postgres connection "model.compute_iq.stg_instances"
+[0m22:59:51.475467 [debug] [Thread-1 (]: On model.compute_iq.stg_instance_metrics: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.stg_instance_metrics"} */
+alter table "computeiq"."analytics"."stg_instance_metrics__dbt_tmp" rename to "stg_instance_metrics"
+[0m22:59:51.476034 [debug] [Thread-2 (]: On model.compute_iq.stg_instances: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.stg_instances"} */
+alter table "computeiq"."analytics"."stg_instances__dbt_tmp" rename to "stg_instances"
+[0m22:59:51.476877 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m22:59:51.477225 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m22:59:51.500810 [debug] [Thread-2 (]: On model.compute_iq.stg_instances: COMMIT
+[0m22:59:51.501396 [debug] [Thread-1 (]: On model.compute_iq.stg_instance_metrics: COMMIT
+[0m22:59:51.501777 [debug] [Thread-2 (]: Using postgres connection "model.compute_iq.stg_instances"
+[0m22:59:51.502353 [debug] [Thread-1 (]: Using postgres connection "model.compute_iq.stg_instance_metrics"
+[0m22:59:51.502929 [debug] [Thread-2 (]: On model.compute_iq.stg_instances: COMMIT
+[0m22:59:51.503531 [debug] [Thread-1 (]: On model.compute_iq.stg_instance_metrics: COMMIT
+[0m22:59:51.506343 [debug] [Thread-2 (]: SQL status: COMMIT in 0.002 seconds
+[0m22:59:51.511520 [debug] [Thread-2 (]: Applying DROP to: "computeiq"."analytics"."stg_instances__dbt_backup"
+[0m22:59:51.511867 [debug] [Thread-1 (]: SQL status: COMMIT in 0.008 seconds
+[0m22:59:51.518465 [debug] [Thread-2 (]: Using postgres connection "model.compute_iq.stg_instances"
+[0m22:59:51.520027 [debug] [Thread-1 (]: Applying DROP to: "computeiq"."analytics"."stg_instance_metrics__dbt_backup"
+[0m22:59:51.520628 [debug] [Thread-2 (]: On model.compute_iq.stg_instances: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.stg_instances"} */
+drop view if exists "computeiq"."analytics"."stg_instances__dbt_backup" cascade
+[0m22:59:51.521442 [debug] [Thread-1 (]: Using postgres connection "model.compute_iq.stg_instance_metrics"
+[0m22:59:51.522194 [debug] [Thread-1 (]: On model.compute_iq.stg_instance_metrics: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.stg_instance_metrics"} */
+drop view if exists "computeiq"."analytics"."stg_instance_metrics__dbt_backup" cascade
+[0m22:59:51.523512 [debug] [Thread-2 (]: SQL status: DROP VIEW in 0.002 seconds
+[0m22:59:51.525920 [debug] [Thread-2 (]: On model.compute_iq.stg_instances: Close
+[0m22:59:51.526318 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.004 seconds
+[0m22:59:51.528977 [debug] [Thread-1 (]: On model.compute_iq.stg_instance_metrics: Close
+[0m22:59:51.529925 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3dd83037-fd58-4d99-b082-1fd357cbbcd6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70c4373efc80>]}
+[0m22:59:51.530286 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3dd83037-fd58-4d99-b082-1fd357cbbcd6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70c4373eec90>]}
+[0m22:59:51.530909 [info ] [Thread-2 (]: 2 of 3 OK created sql view model analytics.stg_instances ....................... [[32mCREATE VIEW[0m in 0.15s]
+[0m22:59:51.532452 [debug] [Thread-2 (]: Finished running node model.compute_iq.stg_instances
+[0m22:59:51.531924 [info ] [Thread-1 (]: 1 of 3 OK created sql view model analytics.stg_instance_metrics ................ [[32mCREATE VIEW[0m in 0.16s]
+[0m22:59:51.533560 [debug] [Thread-1 (]: Finished running node model.compute_iq.stg_instance_metrics
+[0m22:59:51.534732 [debug] [Thread-4 (]: Began running node model.compute_iq.int_instance_hourly_costs
+[0m22:59:51.535437 [info ] [Thread-4 (]: 3 of 3 START sql incremental model analytics.int_instance_hourly_costs ......... [RUN]
+[0m22:59:51.536132 [debug] [Thread-4 (]: Acquiring new postgres connection 'model.compute_iq.int_instance_hourly_costs'
+[0m22:59:51.536615 [debug] [Thread-4 (]: Began compiling node model.compute_iq.int_instance_hourly_costs
+[0m22:59:51.549769 [debug] [Thread-4 (]: Writing injected SQL for node "model.compute_iq.int_instance_hourly_costs"
+[0m22:59:51.556610 [debug] [Thread-4 (]: Began executing node model.compute_iq.int_instance_hourly_costs
+[0m22:59:51.591320 [debug] [Thread-4 (]: Using postgres connection "model.compute_iq.int_instance_hourly_costs"
+[0m22:59:51.592032 [debug] [Thread-4 (]: On model.compute_iq.int_instance_hourly_costs: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.int_instance_hourly_costs"} */
+
+    
+  
+    
+
+  create temporary table "int_instance_hourly_costs__dbt_tmp225951578677"
+  
+  
+    as
+  
+  (
+    
+
+SELECT
+    m.instance_id,
+    m.timestamp,
+    i.instance_type,
+    i.cpu_count,
+    i.gpu_count,
+    i.hourly_cost
+FROM "computeiq"."analytics"."stg_instance_metrics" AS m
+LEFT JOIN "computeiq"."analytics"."stg_instances" AS i ON m.instance_id = i.instance_id
+
+
+WHERE m.timestamp >= (
+    SELECT COALESCE(MAX(timestamp) - INTERVAL '3 days', '1900-01-01'::timestamptz)
+    FROM "computeiq"."analytics"."int_instance_hourly_costs"
+                    )
+
+  );
+  
+  
+[0m22:59:51.592518 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m22:59:51.625621 [debug] [Thread-4 (]: SQL status: SELECT 7300 in 0.033 seconds
+[0m22:59:51.638543 [debug] [Thread-4 (]: Using postgres connection "model.compute_iq.int_instance_hourly_costs"
+[0m22:59:51.639258 [debug] [Thread-4 (]: On model.compute_iq.int_instance_hourly_costs: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.int_instance_hourly_costs"} */
+
+      select
+          column_name,
+          data_type,
+          character_maximum_length,
+          numeric_precision,
+          numeric_scale
+
+      from INFORMATION_SCHEMA.columns
+      where table_name = 'int_instance_hourly_costs__dbt_tmp225951578677'
+        
+      order by ordinal_position
+
+  
+[0m22:59:51.645264 [debug] [Thread-4 (]: SQL status: SELECT 6 in 0.005 seconds
+[0m22:59:51.649556 [debug] [Thread-4 (]: Using postgres connection "model.compute_iq.int_instance_hourly_costs"
+[0m22:59:51.650085 [debug] [Thread-4 (]: On model.compute_iq.int_instance_hourly_costs: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.int_instance_hourly_costs"} */
+
+      select
+          column_name,
+          data_type,
+          character_maximum_length,
+          numeric_precision,
+          numeric_scale
+
+      from "computeiq".INFORMATION_SCHEMA.columns
+      where table_name = 'int_instance_hourly_costs'
+        
+        and table_schema = 'analytics'
+        
+      order by ordinal_position
+
+  
+[0m22:59:51.652978 [debug] [Thread-4 (]: SQL status: SELECT 6 in 0.002 seconds
+[0m22:59:51.663006 [debug] [Thread-4 (]: Using postgres connection "model.compute_iq.int_instance_hourly_costs"
+[0m22:59:51.663596 [debug] [Thread-4 (]: On model.compute_iq.int_instance_hourly_costs: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.int_instance_hourly_costs"} */
+
+      select
+          column_name,
+          data_type,
+          character_maximum_length,
+          numeric_precision,
+          numeric_scale
+
+      from "computeiq".INFORMATION_SCHEMA.columns
+      where table_name = 'int_instance_hourly_costs'
+        
+        and table_schema = 'analytics'
+        
+      order by ordinal_position
+
+  
+[0m22:59:51.666022 [debug] [Thread-4 (]: SQL status: SELECT 6 in 0.002 seconds
+[0m22:59:51.676963 [debug] [Thread-4 (]: Writing runtime sql for node "model.compute_iq.int_instance_hourly_costs"
+[0m22:59:51.683625 [debug] [Thread-4 (]: Using postgres connection "model.compute_iq.int_instance_hourly_costs"
+[0m22:59:51.684135 [debug] [Thread-4 (]: On model.compute_iq.int_instance_hourly_costs: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.int_instance_hourly_costs"} */
+
+      
+        delete from "computeiq"."analytics"."int_instance_hourly_costs" as DBT_INTERNAL_DEST
+        where (instance_id, timestamp) in (
+            select distinct instance_id, timestamp
+            from "int_instance_hourly_costs__dbt_tmp225951578677" as DBT_INTERNAL_SOURCE
+        );
+
+    
+
+    insert into "computeiq"."analytics"."int_instance_hourly_costs" ("instance_id", "timestamp", "instance_type", "cpu_count", "gpu_count", "hourly_cost")
+    (
+        select "instance_id", "timestamp", "instance_type", "cpu_count", "gpu_count", "hourly_cost"
+        from "int_instance_hourly_costs__dbt_tmp225951578677"
+    )
+  
+[0m22:59:51.705461 [debug] [Thread-4 (]: SQL status: INSERT 0 7300 in 0.021 seconds
+[0m22:59:51.707681 [debug] [Thread-4 (]: On model.compute_iq.int_instance_hourly_costs: COMMIT
+[0m22:59:51.708310 [debug] [Thread-4 (]: Using postgres connection "model.compute_iq.int_instance_hourly_costs"
+[0m22:59:51.708791 [debug] [Thread-4 (]: On model.compute_iq.int_instance_hourly_costs: COMMIT
+[0m22:59:51.719348 [debug] [Thread-4 (]: SQL status: COMMIT in 0.010 seconds
+[0m22:59:51.720586 [debug] [Thread-4 (]: On model.compute_iq.int_instance_hourly_costs: Close
+[0m22:59:51.721434 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '3dd83037-fd58-4d99-b082-1fd357cbbcd6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70c4393bc650>]}
+[0m22:59:51.722222 [info ] [Thread-4 (]: 3 of 3 OK created sql incremental model analytics.int_instance_hourly_costs .... [[32mINSERT 0 7300[0m in 0.19s]
+[0m22:59:51.722975 [debug] [Thread-4 (]: Finished running node model.compute_iq.int_instance_hourly_costs
+[0m22:59:51.725121 [debug] [MainThread]: On master: COMMIT
+[0m22:59:51.725553 [debug] [MainThread]: Using postgres connection "master"
+[0m22:59:51.725962 [debug] [MainThread]: On master: COMMIT
+[0m22:59:51.726363 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m22:59:51.735184 [debug] [MainThread]: SQL status: COMMIT in 0.009 seconds
+[0m22:59:51.735733 [debug] [MainThread]: On master: Close
+[0m22:59:51.736322 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m22:59:51.736696 [debug] [MainThread]: Connection 'model.compute_iq.stg_instance_metrics' was properly closed.
+[0m22:59:51.737084 [debug] [MainThread]: Connection 'model.compute_iq.stg_instances' was properly closed.
+[0m22:59:51.737466 [debug] [MainThread]: Connection 'model.compute_iq.int_instance_hourly_costs' was properly closed.
+[0m22:59:51.737950 [info ] [MainThread]: 
+[0m22:59:51.738433 [info ] [MainThread]: Finished running 1 incremental model, 2 view models in 0 hours 0 minutes and 0.56 seconds (0.56s).
+[0m22:59:51.739612 [debug] [MainThread]: Command end result
+[0m22:59:51.784988 [debug] [MainThread]: Wrote artifact WritableManifest to /app/target/manifest.json
+[0m22:59:51.789827 [debug] [MainThread]: Wrote artifact SemanticManifest to /app/target/semantic_manifest.json
+[0m22:59:51.794531 [debug] [MainThread]: Wrote artifact OsiDocument to /app/target/osi_document.json
+[0m22:59:51.804401 [debug] [MainThread]: Wrote artifact RunExecutionResult to /app/target/run_results.json
+[0m22:59:51.804839 [info ] [MainThread]: 
+[0m22:59:51.805366 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m22:59:51.806049 [info ] [MainThread]: 
+[0m22:59:51.806640 [info ] [MainThread]: Done. PASS=3 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=3
+[0m22:59:51.808495 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 1.5763997, "process_in_blocks": "128240", "process_kernel_time": 0.438745, "process_mem_max_rss": "135200", "process_out_blocks": "2200", "process_user_time": 2.664674}
+[0m22:59:51.809150 [debug] [MainThread]: Command `dbt run` succeeded at 22:59:51.809033 after 1.58 seconds
+[0m22:59:51.809657 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70c43b8a2480>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70c43b8a1d60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70c43bb529f0>]}
+[0m22:59:51.810176 [debug] [MainThread]: Flushing usage events
+[0m22:59:52.251242 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m23:00:19.825657 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70b79d427f50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70b7a06034d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70b79e1da330>]}
+
+
+============================== 23:00:19.832675 | 6b41bce4-8620-4830-861e-cc85bf20b5d5 ==============================
+[0m23:00:19.832675 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m23:00:19.833918 [debug] [MainThread]: running dbt with arguments {'empty': 'False', 'use_experimental_parser': 'False', 'cache_selected_only': 'False', 'warn_error': 'None', 'printer_width': '80', 'hints_enabled': 'True', 'static_parser': 'True', 'log_path': '/app/logs', 'introspect': 'True', 'log_format': 'default', 'indirect_selection': 'eager', 'fail_fast': 'False', 'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'use_colors': 'True', 'quiet': 'False', 'write_json': 'True', 'log_cache_events': 'False', 'no_print': 'None', 'profiles_dir': '/app', 'maximum_seed_size_mib': '1', 'invocation_command': 'dbt run --project-dir /app --profiles-dir /app', 'version_check': 'True', 'debug': 'False', 'target_path': 'None', 'send_anonymous_usage_stats': 'True'}
+[0m23:00:19.834964 [debug] [MainThread]: Tracking: tracking
+[0m23:00:19.996066 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '6b41bce4-8620-4830-861e-cc85bf20b5d5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70b7a04fa450>]}
+[0m23:00:20.057772 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '6b41bce4-8620-4830-861e-cc85bf20b5d5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70b79d34a390>]}
+[0m23:00:20.059867 [info ] [MainThread]: Registered adapter: postgres=1.11.0
+[0m23:00:20.130681 [debug] [MainThread]: checksum: a8c4bb450c464653e70ec0b788c367d1ac1c8630300c0abccba44bfa19b065b0, vars: {}, profile: compute_iq, target: dev, version: 1.13.0b1
+[0m23:00:20.320845 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m23:00:20.321498 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m23:00:20.321986 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m23:00:20.331101 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '6b41bce4-8620-4830-861e-cc85bf20b5d5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70b79c38ed80>]}
+[0m23:00:20.480582 [debug] [MainThread]: Wrote artifact WritableManifest to /app/target/manifest.json
+[0m23:00:20.486245 [debug] [MainThread]: Wrote artifact SemanticManifest to /app/target/semantic_manifest.json
+[0m23:00:20.506731 [debug] [MainThread]: Wrote artifact OsiDocument to /app/target/osi_document.json
+[0m23:00:20.528499 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '6b41bce4-8620-4830-861e-cc85bf20b5d5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70b79b3cdb20>]}
+[0m23:00:20.529264 [info ] [MainThread]: Found 4 models, 6 data tests, 2 sources, 480 macros
+[0m23:00:20.529902 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '6b41bce4-8620-4830-861e-cc85bf20b5d5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70b79bb7aa50>]}
+[0m23:00:20.532344 [info ] [MainThread]: 
+[0m23:00:20.533003 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m23:00:20.533570 [info ] [MainThread]: 
+[0m23:00:20.534404 [debug] [MainThread]: Acquiring new postgres connection 'master'
+[0m23:00:20.539323 [debug] [ThreadPool]: Acquiring new postgres connection 'list_computeiq'
+[0m23:00:20.655918 [debug] [ThreadPool]: Using postgres connection "list_computeiq"
+[0m23:00:20.656675 [debug] [ThreadPool]: On list_computeiq: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "connection_name": "list_computeiq"} */
+
+    select distinct nspname from pg_namespace
+  
+[0m23:00:20.657180 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m23:00:20.669501 [debug] [ThreadPool]: SQL status: SELECT 10 in 0.012 seconds
+[0m23:00:20.671182 [debug] [ThreadPool]: On list_computeiq: Close
+[0m23:00:20.673418 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_computeiq, now list_computeiq_analytics)
+[0m23:00:20.680781 [debug] [ThreadPool]: Using postgres connection "list_computeiq_analytics"
+[0m23:00:20.681722 [debug] [ThreadPool]: On list_computeiq_analytics: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "connection_name": "list_computeiq_analytics"} */
+select
+      'computeiq' as database,
+      tablename as name,
+      schemaname as schema,
+      'table' as type
+    from pg_tables
+    where schemaname ilike 'analytics'
+    union all
+    select
+      'computeiq' as database,
+      viewname as name,
+      schemaname as schema,
+      'view' as type
+    from pg_views
+    where schemaname ilike 'analytics'
+    union all
+    select
+      'computeiq' as database,
+      matviewname as name,
+      schemaname as schema,
+      'materialized_view' as type
+    from pg_matviews
+    where schemaname ilike 'analytics'
+    union all
+    select distinct
+     'computeiq' as database,
+     proname as name,
+     ns.nspname as schema,
+     'function' as type
+    from pg_proc
+     join pg_namespace as ns on pronamespace = ns.oid
+    where ns.nspname ilike 'analytics'
+  
+[0m23:00:20.682894 [debug] [ThreadPool]: Opening a new connection, currently in state closed
+[0m23:00:20.695450 [debug] [ThreadPool]: SQL status: SELECT 3 in 0.012 seconds
+[0m23:00:20.697297 [debug] [ThreadPool]: On list_computeiq_analytics: ROLLBACK
+[0m23:00:20.697973 [debug] [ThreadPool]: On list_computeiq_analytics: Close
+[0m23:00:20.702575 [debug] [MainThread]: Using postgres connection "master"
+[0m23:00:20.703174 [debug] [MainThread]: On master: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "connection_name": "master"} */
+select distinct
+        dependent_namespace.nspname as dependent_schema,
+        dependent_class.relname as dependent_name,
+        referenced_namespace.nspname as referenced_schema,
+        referenced_class.relname as referenced_name
+
+    -- Query for views: views are entries in pg_class with an entry in pg_rewrite, but we avoid
+    -- a seq scan on pg_rewrite by leveraging the fact there is an "internal" row in pg_depend for
+    -- the view...
+    from pg_class as dependent_class
+    join pg_namespace as dependent_namespace on dependent_namespace.oid = dependent_class.relnamespace
+    join pg_depend as dependent_depend on dependent_depend.refobjid = dependent_class.oid
+        and dependent_depend.classid = 'pg_rewrite'::regclass
+        and dependent_depend.refclassid = 'pg_class'::regclass
+        and dependent_depend.deptype = 'i'
+
+    -- ... and via pg_depend (that has a row per column, hence the need for "distinct" above, and
+    -- making sure to exclude the internal row to avoid a view appearing to depend on itself)...
+    join pg_depend as joining_depend on joining_depend.objid = dependent_depend.objid
+        and joining_depend.classid = 'pg_rewrite'::regclass
+        and joining_depend.refclassid = 'pg_class'::regclass
+        and joining_depend.refobjid != dependent_depend.refobjid
+
+    -- ... we can find the tables they query from in pg_class, but excluding system tables. Note we
+    -- don't need need to exclude _dependent_ system tables, because they only query from other
+    -- system tables, and so are automatically excluded by excluding _referenced_ system tables
+    join pg_class as referenced_class on referenced_class.oid = joining_depend.refobjid
+    join pg_namespace as referenced_namespace on referenced_namespace.oid = referenced_class.relnamespace
+        and referenced_namespace.nspname != 'information_schema'
+        and referenced_namespace.nspname not like 'pg\_%'
+
+    order by
+        dependent_schema, dependent_name, referenced_schema, referenced_name;
+[0m23:00:20.703715 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m23:00:20.714770 [debug] [MainThread]: SQL status: SELECT 2 in 0.011 seconds
+[0m23:00:20.716363 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '6b41bce4-8620-4830-861e-cc85bf20b5d5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70b79b3cdc10>]}
+[0m23:00:20.717000 [debug] [MainThread]: On master: ROLLBACK
+[0m23:00:20.717635 [debug] [MainThread]: On master: COMMIT
+[0m23:00:20.718065 [debug] [MainThread]: Using postgres connection "master"
+[0m23:00:20.718451 [debug] [MainThread]: On master: COMMIT
+[0m23:00:20.719116 [debug] [MainThread]: SQL status: COMMIT in 0.000 seconds
+[0m23:00:20.719519 [debug] [MainThread]: On master: Close
+[0m23:00:20.724942 [debug] [Thread-1 (]: Began running node model.compute_iq.stg_instance_metrics
+[0m23:00:20.725379 [debug] [Thread-2 (]: Began running node model.compute_iq.stg_instances
+[0m23:00:20.725958 [info ] [Thread-1 (]: 1 of 3 START sql view model analytics.stg_instance_metrics ..................... [RUN]
+[0m23:00:20.726766 [info ] [Thread-2 (]: 2 of 3 START sql view model analytics.stg_instances ............................ [RUN]
+[0m23:00:20.727533 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly list_computeiq_analytics, now model.compute_iq.stg_instance_metrics)
+[0m23:00:20.728278 [debug] [Thread-2 (]: Acquiring new postgres connection 'model.compute_iq.stg_instances'
+[0m23:00:20.728877 [debug] [Thread-1 (]: Began compiling node model.compute_iq.stg_instance_metrics
+[0m23:00:20.729450 [debug] [Thread-2 (]: Began compiling node model.compute_iq.stg_instances
+[0m23:00:20.735816 [debug] [Thread-1 (]: Writing injected SQL for node "model.compute_iq.stg_instance_metrics"
+[0m23:00:20.737896 [debug] [Thread-2 (]: Writing injected SQL for node "model.compute_iq.stg_instances"
+[0m23:00:20.743050 [debug] [Thread-1 (]: Began executing node model.compute_iq.stg_instance_metrics
+[0m23:00:20.748949 [debug] [Thread-2 (]: Began executing node model.compute_iq.stg_instances
+[0m23:00:20.791255 [debug] [Thread-1 (]: Writing runtime sql for node "model.compute_iq.stg_instance_metrics"
+[0m23:00:20.791944 [debug] [Thread-2 (]: Writing runtime sql for node "model.compute_iq.stg_instances"
+[0m23:00:20.798470 [debug] [Thread-2 (]: Using postgres connection "model.compute_iq.stg_instances"
+[0m23:00:20.799140 [debug] [Thread-2 (]: On model.compute_iq.stg_instances: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.stg_instances"} */
+
+  create view "computeiq"."analytics"."stg_instances__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    instance_id,
+    instance_type,
+    cpu_count,
+    gpu_count,
+    hourly_cost
+FROM "computeiq"."raw"."instances"
+  );
+[0m23:00:20.799706 [debug] [Thread-1 (]: Using postgres connection "model.compute_iq.stg_instance_metrics"
+[0m23:00:20.800107 [debug] [Thread-2 (]: Opening a new connection, currently in state init
+[0m23:00:20.800734 [debug] [Thread-1 (]: On model.compute_iq.stg_instance_metrics: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.stg_instance_metrics"} */
+
+  create view "computeiq"."analytics"."stg_instance_metrics__dbt_tmp"
+    
+    
+  as (
+    SELECT
+    instance_id,
+    timestamp,
+    cpu_util,
+    gpu_util
+FROM "computeiq"."raw"."instance_metrics"
+  );
+[0m23:00:20.801656 [debug] [Thread-1 (]: Opening a new connection, currently in state closed
+[0m23:00:20.813412 [debug] [Thread-2 (]: SQL status: CREATE VIEW in 0.013 seconds
+[0m23:00:20.815360 [debug] [Thread-1 (]: SQL status: CREATE VIEW in 0.014 seconds
+[0m23:00:20.821410 [debug] [Thread-2 (]: Using postgres connection "model.compute_iq.stg_instances"
+[0m23:00:20.824337 [debug] [Thread-1 (]: Using postgres connection "model.compute_iq.stg_instance_metrics"
+[0m23:00:20.825010 [debug] [Thread-2 (]: On model.compute_iq.stg_instances: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.stg_instances"} */
+alter table "computeiq"."analytics"."stg_instances" rename to "stg_instances__dbt_backup"
+[0m23:00:20.825688 [debug] [Thread-1 (]: On model.compute_iq.stg_instance_metrics: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.stg_instance_metrics"} */
+alter table "computeiq"."analytics"."stg_instance_metrics" rename to "stg_instance_metrics__dbt_backup"
+[0m23:00:20.826786 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m23:00:20.827127 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.001 seconds
+[0m23:00:20.829149 [debug] [Thread-2 (]: Using postgres connection "model.compute_iq.stg_instances"
+[0m23:00:20.831333 [debug] [Thread-1 (]: Using postgres connection "model.compute_iq.stg_instance_metrics"
+[0m23:00:20.831959 [debug] [Thread-2 (]: On model.compute_iq.stg_instances: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.stg_instances"} */
+alter table "computeiq"."analytics"."stg_instances__dbt_tmp" rename to "stg_instances"
+[0m23:00:20.832545 [debug] [Thread-1 (]: On model.compute_iq.stg_instance_metrics: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.stg_instance_metrics"} */
+alter table "computeiq"."analytics"."stg_instance_metrics__dbt_tmp" rename to "stg_instance_metrics"
+[0m23:00:20.833554 [debug] [Thread-2 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m23:00:20.834044 [debug] [Thread-1 (]: SQL status: ALTER TABLE in 0.000 seconds
+[0m23:00:20.860905 [debug] [Thread-1 (]: On model.compute_iq.stg_instance_metrics: COMMIT
+[0m23:00:20.863719 [debug] [Thread-2 (]: On model.compute_iq.stg_instances: COMMIT
+[0m23:00:20.864170 [debug] [Thread-1 (]: Using postgres connection "model.compute_iq.stg_instance_metrics"
+[0m23:00:20.864824 [debug] [Thread-2 (]: Using postgres connection "model.compute_iq.stg_instances"
+[0m23:00:20.865465 [debug] [Thread-1 (]: On model.compute_iq.stg_instance_metrics: COMMIT
+[0m23:00:20.865986 [debug] [Thread-2 (]: On model.compute_iq.stg_instances: COMMIT
+[0m23:00:20.867695 [debug] [Thread-1 (]: SQL status: COMMIT in 0.001 seconds
+[0m23:00:20.873533 [debug] [Thread-2 (]: SQL status: COMMIT in 0.007 seconds
+[0m23:00:20.875056 [debug] [Thread-1 (]: Applying DROP to: "computeiq"."analytics"."stg_instance_metrics__dbt_backup"
+[0m23:00:20.876628 [debug] [Thread-2 (]: Applying DROP to: "computeiq"."analytics"."stg_instances__dbt_backup"
+[0m23:00:20.881998 [debug] [Thread-1 (]: Using postgres connection "model.compute_iq.stg_instance_metrics"
+[0m23:00:20.882935 [debug] [Thread-2 (]: Using postgres connection "model.compute_iq.stg_instances"
+[0m23:00:20.883485 [debug] [Thread-1 (]: On model.compute_iq.stg_instance_metrics: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.stg_instance_metrics"} */
+drop view if exists "computeiq"."analytics"."stg_instance_metrics__dbt_backup" cascade
+[0m23:00:20.884013 [debug] [Thread-2 (]: On model.compute_iq.stg_instances: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.stg_instances"} */
+drop view if exists "computeiq"."analytics"."stg_instances__dbt_backup" cascade
+[0m23:00:20.886473 [debug] [Thread-1 (]: SQL status: DROP VIEW in 0.002 seconds
+[0m23:00:20.888897 [debug] [Thread-1 (]: On model.compute_iq.stg_instance_metrics: Close
+[0m23:00:20.889295 [debug] [Thread-2 (]: SQL status: DROP VIEW in 0.004 seconds
+[0m23:00:20.890965 [debug] [Thread-1 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '6b41bce4-8620-4830-861e-cc85bf20b5d5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70b7a04f9580>]}
+[0m23:00:20.892550 [debug] [Thread-2 (]: On model.compute_iq.stg_instances: Close
+[0m23:00:20.893580 [info ] [Thread-1 (]: 1 of 3 OK created sql view model analytics.stg_instance_metrics ................ [[32mCREATE VIEW[0m in 0.16s]
+[0m23:00:20.894395 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '6b41bce4-8620-4830-861e-cc85bf20b5d5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70b79e7342c0>]}
+[0m23:00:20.894981 [debug] [Thread-1 (]: Finished running node model.compute_iq.stg_instance_metrics
+[0m23:00:20.895792 [info ] [Thread-2 (]: 2 of 3 OK created sql view model analytics.stg_instances ....................... [[32mCREATE VIEW[0m in 0.17s]
+[0m23:00:20.896907 [debug] [Thread-2 (]: Finished running node model.compute_iq.stg_instances
+[0m23:00:20.898045 [debug] [Thread-4 (]: Began running node model.compute_iq.int_instance_hourly_costs
+[0m23:00:20.898697 [info ] [Thread-4 (]: 3 of 3 START sql incremental model analytics.int_instance_hourly_costs ......... [RUN]
+[0m23:00:20.899433 [debug] [Thread-4 (]: Acquiring new postgres connection 'model.compute_iq.int_instance_hourly_costs'
+[0m23:00:20.899996 [debug] [Thread-4 (]: Began compiling node model.compute_iq.int_instance_hourly_costs
+[0m23:00:20.908284 [debug] [Thread-4 (]: Writing injected SQL for node "model.compute_iq.int_instance_hourly_costs"
+[0m23:00:20.915453 [debug] [Thread-4 (]: Began executing node model.compute_iq.int_instance_hourly_costs
+[0m23:00:20.954973 [debug] [Thread-4 (]: Using postgres connection "model.compute_iq.int_instance_hourly_costs"
+[0m23:00:20.955731 [debug] [Thread-4 (]: On model.compute_iq.int_instance_hourly_costs: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.int_instance_hourly_costs"} */
+
+    
+  
+    
+
+  create temporary table "int_instance_hourly_costs__dbt_tmp230020941186"
+  
+  
+    as
+  
+  (
+    
+
+SELECT
+    m.instance_id,
+    m.timestamp,
+    i.instance_type,
+    i.cpu_count,
+    i.gpu_count,
+    i.hourly_cost
+FROM "computeiq"."analytics"."stg_instance_metrics" AS m
+LEFT JOIN "computeiq"."analytics"."stg_instances" AS i ON m.instance_id = i.instance_id
+
+
+WHERE m.timestamp >= (
+    SELECT COALESCE(MAX(timestamp) - INTERVAL '3 days', '1900-01-01'::timestamptz)
+    FROM "computeiq"."analytics"."int_instance_hourly_costs"
+                    )
+
+  );
+  
+  
+[0m23:00:20.956280 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m23:00:20.982755 [debug] [Thread-4 (]: SQL status: SELECT 7300 in 0.026 seconds
+[0m23:00:20.995795 [debug] [Thread-4 (]: Using postgres connection "model.compute_iq.int_instance_hourly_costs"
+[0m23:00:20.996499 [debug] [Thread-4 (]: On model.compute_iq.int_instance_hourly_costs: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.int_instance_hourly_costs"} */
+
+      select
+          column_name,
+          data_type,
+          character_maximum_length,
+          numeric_precision,
+          numeric_scale
+
+      from INFORMATION_SCHEMA.columns
+      where table_name = 'int_instance_hourly_costs__dbt_tmp230020941186'
+        
+      order by ordinal_position
+
+  
+[0m23:00:21.002703 [debug] [Thread-4 (]: SQL status: SELECT 6 in 0.006 seconds
+[0m23:00:21.007123 [debug] [Thread-4 (]: Using postgres connection "model.compute_iq.int_instance_hourly_costs"
+[0m23:00:21.007792 [debug] [Thread-4 (]: On model.compute_iq.int_instance_hourly_costs: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.int_instance_hourly_costs"} */
+
+      select
+          column_name,
+          data_type,
+          character_maximum_length,
+          numeric_precision,
+          numeric_scale
+
+      from "computeiq".INFORMATION_SCHEMA.columns
+      where table_name = 'int_instance_hourly_costs'
+        
+        and table_schema = 'analytics'
+        
+      order by ordinal_position
+
+  
+[0m23:00:21.010789 [debug] [Thread-4 (]: SQL status: SELECT 6 in 0.002 seconds
+[0m23:00:21.021234 [debug] [Thread-4 (]: Using postgres connection "model.compute_iq.int_instance_hourly_costs"
+[0m23:00:21.021844 [debug] [Thread-4 (]: On model.compute_iq.int_instance_hourly_costs: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.int_instance_hourly_costs"} */
+
+      select
+          column_name,
+          data_type,
+          character_maximum_length,
+          numeric_precision,
+          numeric_scale
+
+      from "computeiq".INFORMATION_SCHEMA.columns
+      where table_name = 'int_instance_hourly_costs'
+        
+        and table_schema = 'analytics'
+        
+      order by ordinal_position
+
+  
+[0m23:00:21.024591 [debug] [Thread-4 (]: SQL status: SELECT 6 in 0.002 seconds
+[0m23:00:21.036017 [debug] [Thread-4 (]: Writing runtime sql for node "model.compute_iq.int_instance_hourly_costs"
+[0m23:00:21.044017 [debug] [Thread-4 (]: Using postgres connection "model.compute_iq.int_instance_hourly_costs"
+[0m23:00:21.044689 [debug] [Thread-4 (]: On model.compute_iq.int_instance_hourly_costs: /* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "compute_iq", "target_name": "dev", "node_id": "model.compute_iq.int_instance_hourly_costs"} */
+
+      
+        delete from "computeiq"."analytics"."int_instance_hourly_costs" as DBT_INTERNAL_DEST
+        where (instance_id, timestamp) in (
+            select distinct instance_id, timestamp
+            from "int_instance_hourly_costs__dbt_tmp230020941186" as DBT_INTERNAL_SOURCE
+        );
+
+    
+
+    insert into "computeiq"."analytics"."int_instance_hourly_costs" ("instance_id", "timestamp", "instance_type", "cpu_count", "gpu_count", "hourly_cost")
+    (
+        select "instance_id", "timestamp", "instance_type", "cpu_count", "gpu_count", "hourly_cost"
+        from "int_instance_hourly_costs__dbt_tmp230020941186"
+    )
+  
+[0m23:00:21.066381 [debug] [Thread-4 (]: SQL status: INSERT 0 7300 in 0.021 seconds
+[0m23:00:21.068492 [debug] [Thread-4 (]: On model.compute_iq.int_instance_hourly_costs: COMMIT
+[0m23:00:21.069097 [debug] [Thread-4 (]: Using postgres connection "model.compute_iq.int_instance_hourly_costs"
+[0m23:00:21.069588 [debug] [Thread-4 (]: On model.compute_iq.int_instance_hourly_costs: COMMIT
+[0m23:00:21.073084 [debug] [Thread-4 (]: SQL status: COMMIT in 0.003 seconds
+[0m23:00:21.074237 [debug] [Thread-4 (]: On model.compute_iq.int_instance_hourly_costs: Close
+[0m23:00:21.075077 [debug] [Thread-4 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '6b41bce4-8620-4830-861e-cc85bf20b5d5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70b79e011310>]}
+[0m23:00:21.075889 [info ] [Thread-4 (]: 3 of 3 OK created sql incremental model analytics.int_instance_hourly_costs .... [[32mINSERT 0 7300[0m in 0.18s]
+[0m23:00:21.076684 [debug] [Thread-4 (]: Finished running node model.compute_iq.int_instance_hourly_costs
+[0m23:00:21.078971 [debug] [MainThread]: On master: COMMIT
+[0m23:00:21.079422 [debug] [MainThread]: Using postgres connection "master"
+[0m23:00:21.079878 [debug] [MainThread]: On master: COMMIT
+[0m23:00:21.080305 [debug] [MainThread]: Opening a new connection, currently in state closed
+[0m23:00:21.089249 [debug] [MainThread]: SQL status: COMMIT in 0.009 seconds
+[0m23:00:21.089821 [debug] [MainThread]: On master: Close
+[0m23:00:21.090519 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m23:00:21.090997 [debug] [MainThread]: Connection 'model.compute_iq.stg_instance_metrics' was properly closed.
+[0m23:00:21.091439 [debug] [MainThread]: Connection 'model.compute_iq.stg_instances' was properly closed.
+[0m23:00:21.091868 [debug] [MainThread]: Connection 'model.compute_iq.int_instance_hourly_costs' was properly closed.
+[0m23:00:21.092420 [info ] [MainThread]: 
+[0m23:00:21.092968 [info ] [MainThread]: Finished running 1 incremental model, 2 view models in 0 hours 0 minutes and 0.56 seconds (0.56s).
+[0m23:00:21.094063 [debug] [MainThread]: Command end result
+[0m23:00:21.145026 [debug] [MainThread]: Wrote artifact WritableManifest to /app/target/manifest.json
+[0m23:00:21.151097 [debug] [MainThread]: Wrote artifact SemanticManifest to /app/target/semantic_manifest.json
+[0m23:00:21.157078 [debug] [MainThread]: Wrote artifact OsiDocument to /app/target/osi_document.json
+[0m23:00:21.168142 [debug] [MainThread]: Wrote artifact RunExecutionResult to /app/target/run_results.json
+[0m23:00:21.168733 [info ] [MainThread]: 
+[0m23:00:21.169413 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m23:00:21.169989 [info ] [MainThread]: 
+[0m23:00:21.170604 [info ] [MainThread]: Done. PASS=3 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=3
+[0m23:00:21.171805 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 1.4352065, "process_in_blocks": "0", "process_kernel_time": 0.287928, "process_mem_max_rss": "136268", "process_out_blocks": "2200", "process_user_time": 2.503374}
+[0m23:00:21.172437 [debug] [MainThread]: Command `dbt run` succeeded at 23:00:21.172320 after 1.44 seconds
+[0m23:00:21.172965 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70b79ed1bf80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70b79b3d4f50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x70b7a04b6ff0>]}
+[0m23:00:21.173511 [debug] [MainThread]: Flushing usage events
+[0m23:00:21.617200 [debug] [MainThread]: An error was encountered while trying to flush usage events

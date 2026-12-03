@@ -1,28 +1,16 @@
 
       
-  
+        delete from "computeiq"."analytics"."int_instance_hourly_costs" as DBT_INTERNAL_DEST
+        where (instance_id, timestamp) in (
+            select distinct instance_id, timestamp
+            from "int_instance_hourly_costs__dbt_tmp230020941186" as DBT_INTERNAL_SOURCE
+        );
+
     
 
-  create  table "computeiq"."analytics"."int_instance_hourly_costs"
-  
-  
-    as
-  
-  (
-    
-
-SELECT
-    m.instance_id,
-    m.timestamp,
-    i.instance_type,
-    i.cpu_count,
-    i.gpu_count,
-    i.hourly_cost
-FROM "computeiq"."analytics"."stg_instance_metrics" AS m
-LEFT JOIN "computeiq"."analytics"."stg_instances" AS i
-    ON m.instance_id = i.instance_id
-
-
-  );
-  
+    insert into "computeiq"."analytics"."int_instance_hourly_costs" ("instance_id", "timestamp", "instance_type", "cpu_count", "gpu_count", "hourly_cost")
+    (
+        select "instance_id", "timestamp", "instance_type", "cpu_count", "gpu_count", "hourly_cost"
+        from "int_instance_hourly_costs__dbt_tmp230020941186"
+    )
   

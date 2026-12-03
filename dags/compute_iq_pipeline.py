@@ -1,8 +1,9 @@
 
 from datetime import timedelta
-
 import pendulum
 from airflow.sdk import dag, task
+from airflow.providers.docker.operators.docker import DockerOperator
+from docker.types import Mount
 
 
 @dag(
@@ -21,11 +22,29 @@ def compute_iq_pipeline():
         retry_delay=timedelta(minutes=5)
     )
     def ingest_raw_data():
-        print("Ingesting raw infrastructure data")
+        from main import main
+        main()
 
-    @task
-    def run_dbt():
-        print("Running dbt transformations")
+    run_dbt = DockerOperator(
+        task_id="run_dbt",
+        image="compute-iq-dbt:dev",
+        command="run --project-dir /app --profiles-dir /app",
+        docker_url="unix:///var/run/docker.sock",
+        network_mode="compute-iq_default",
+        mount_tmp_dir=False,
+        auto_remove="success",
+        environment={
+            "DBT_HOST": "postgres",
+            "DBT_PORT": "5432",
+        },
+        mounts=[Mount(
+                source="/run/desktop/mnt/host/c/Users/maril/PycharmProjects/compute-iq/dbt_project",
+                target="/app",
+                type="bind",
+            )
+        ],
+    )
+
 
     @task
     def validate_data():
@@ -36,7 +55,7 @@ def compute_iq_pipeline():
         print("Reconciling billing records")
 
     ingest = ingest_raw_data()
-    transform = run_dbt()
+    transform = run_dbt
     validate = validate_data()
     reconcile = reconcile_billing()
 

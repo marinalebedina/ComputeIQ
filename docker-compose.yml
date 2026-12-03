@@ -17,25 +17,29 @@ services:
       retries: 5
 
   airflow-init:
-    image: apache/airflow:3.1.3
+    image: compute-iq-airflow:dev
     depends_on:
       postgres:
         condition: service_healthy
     environment: &airflow-env
       AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://computeiq:computeiq_dev@postgres:5432/airflow
+      COMPUTEIQ_DATABASE_URL: postgresql+psycopg2://computeiq:computeiq_dev@postgres:5432/computeiq
       AIRFLOW__CORE__EXECUTOR: LocalExecutor
       AIRFLOW__CORE__LOAD_EXAMPLES: "False"
       AIRFLOW__CORE__EXECUTION_API_SERVER_URL: http://airflow-api:8080/execution/
       AIRFLOW__API_AUTH__JWT_SECRET: "compute-iq-local-dev-jwt-secret-change-me"
     volumes: &airflow-volumes
-        - ./dags:/opt/airflow/dags
-        - ./data:/opt/airflow/data
-        - airflow_logs:/opt/airflow/logs
+      - ./dags:/opt/airflow/dags
+      - ./data:/opt/airflow/data
+      - ./src:/opt/airflow/src
+      - ./main.py:/opt/airflow/main.py
+      - ./dbt_project:/opt/airflow/dbt_project
+      - airflow_logs:/opt/airflow/logs
     command: db migrate
     restart: "no"
 
   airflow-api:
-    image: apache/airflow:3.1.3
+    image: compute-iq-airflow:dev
     depends_on:
       postgres:
         condition: service_healthy
@@ -49,7 +53,7 @@ services:
     command: api-server
 
   airflow-scheduler:
-    image: apache/airflow:3.1.3
+    image: compute-iq-airflow:dev
     depends_on:
       postgres:
         condition: service_healthy
@@ -57,11 +61,18 @@ services:
         condition: service_completed_successfully
     environment:
       <<: *airflow-env
-    volumes: *airflow-volumes
+    volumes:
+      - ./dags:/opt/airflow/dags
+      - ./data:/opt/airflow/data
+      - ./src:/opt/airflow/src
+      - ./main.py:/opt/airflow/main.py
+      - ./dbt_project:/opt/airflow/dbt_project
+      - airflow_logs:/opt/airflow/logs
+      - /var/run/docker.sock:/var/run/docker.sock
     command: scheduler
 
   airflow-dag-processor:
-    image: apache/airflow:3.1.3
+    image: compute-iq-airflow:dev
     depends_on:
       postgres:
         condition: service_healthy
@@ -71,6 +82,19 @@ services:
       <<: *airflow-env
     volumes: *airflow-volumes
     command: dag-processor
+
+  dbt:
+    image: compute-iq-dbt:dev
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - ./dbt_project:/app
+    environment:
+      DBT_HOST: postgres
+      DBT_PORT: "5432"
+    profiles:
+      - batch
 
 volumes:
   postgres_data:

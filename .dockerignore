@@ -1,0 +1,10 @@
+.venv/
+.git/
+.idea/
+__pycache__/
+*.pyc
+data/
+.env
+dbt_project/target/
+dbt_project/logs/
+dbt_project/profiles.yml
