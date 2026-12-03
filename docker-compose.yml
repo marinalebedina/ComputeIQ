@@ -3,8 +3,8 @@ services:
     image: postgres:16
     container_name: compute-iq-postgres
     environment:
-      POSTGRES_USER: computeiq
-      POSTGRES_PASSWORD: computeiq_dev
+      POSTGRES_USER: ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
       POSTGRES_DB: computeiq
     ports:
       - "5433:5432"
@@ -22,12 +22,12 @@ services:
       postgres:
         condition: service_healthy
     environment: &airflow-env
-      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://computeiq:computeiq_dev@postgres:5432/airflow
-      COMPUTEIQ_DATABASE_URL: postgresql+psycopg2://computeiq:computeiq_dev@postgres:5432/computeiq
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:5432/airflow
+      COMPUTEIQ_DATABASE_URL: postgresql+psycopg2://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:5432/computeiq
       AIRFLOW__CORE__EXECUTOR: LocalExecutor
       AIRFLOW__CORE__LOAD_EXAMPLES: "False"
       AIRFLOW__CORE__EXECUTION_API_SERVER_URL: http://airflow-api:8080/execution/
-      AIRFLOW__API_AUTH__JWT_SECRET: "compute-iq-local-dev-jwt-secret-change-me"
+      AIRFLOW__API_AUTH__JWT_SECRET: ${AIRFLOW_JWT_SECRET}
     volumes: &airflow-volumes
       - ./dags:/opt/airflow/dags
       - ./data:/opt/airflow/data
